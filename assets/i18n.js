@@ -67,7 +67,7 @@
     "dir.label": "DIRECTOR",
     "dir.title": "원장 소개",
     "dir.name": "백수경",
-    "dir.nameEn": "Baek Su-gyeong",
+    "dir.nameEn": "Baek Su-kyeong",
     "dir.role": "라인,결 대표 원장",
     "dir.quote": "얼굴마다 다른 선을 존중합니다. 유행보다 오래 남는 자연스러움을 그립니다.",
     "dir.p1": "한 분 한 분의 고유한 얼굴선과 눈썹 결을 존중하며, 과하지 않고 시간이 지나도 자연스러운 아름다움을 추구합니다.",
@@ -239,7 +239,7 @@
 
     "dir.label": "DIRECTOR",
     "dir.title": "The director",
-    "dir.name": "Baek Su-gyeong",
+    "dir.name": "Baek Su-kyeong",
     "dir.nameEn": "백수경",
     "dir.role": "Director, LINE.GYEOL",
     "dir.quote": "Every face has its own line. I draw for what lasts, not for what is trending.",
@@ -248,7 +248,7 @@
     "dir.tag1": "Custom 1:1 design",
     "dir.tag2": "Skin tone & bone structure",
     "dir.tag3": "Ongoing training",
-    "dir.photoAlt": "Baek Su-gyeong, director of LINE.GYEOL",
+    "dir.photoAlt": "Baek Su-kyeong, director of LINE.GYEOL",
 
     "gal.label": "GALLERY",
     "gal.title": "The space and the work",
@@ -348,7 +348,7 @@
 
     "footer.tagline": "Hairstroke brows, hair by hair · a private 1:1 studio, by appointment only",
     "footer.notice": "Treatment photographs on this page include practice work.",
-    "footer.biz": "LINE.GYEOL (라인결) · Director Baek Su-gyeong · Business registration no. 451-13-03393",
+    "footer.biz": "LINE.GYEOL (라인결) · Director Baek Su-kyeong · Business registration no. 451-13-03393",
     "footer.addr": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Korea"
   },
 
@@ -413,7 +413,7 @@
     "dir.label": "DIRECTOR",
     "dir.title": "院长介绍",
     "dir.name": "백수경",
-    "dir.nameEn": "Baek Su-gyeong",
+    "dir.nameEn": "Baek Su-kyeong",
     "dir.role": "LINE.GYEOL 代表院长",
     "dir.quote": "尊重每张脸不同的线条。我画的是比流行更长久、更自然的美。",
     "dir.p1": "尊重每一位客人独特的面部线条与眉部纹理，不过度修饰，追求多年以后依然自然的美。",
@@ -521,7 +521,7 @@
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一对一私人预约制",
     "footer.notice": "本页施术照片包含练习作品。",
-    "footer.biz": "商号 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-gyeong）· 营业执照号 451-13-03393",
+    "footer.biz": "商号 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-kyeong）· 营业执照号 451-13-03393",
     "footer.addr": "韩国 忠清北道 忠州市 圣西2街 20，2层1号"
   },
 
@@ -759,7 +759,7 @@
     "dir.label": "DIRECTOR",
     "dir.title": "院長介紹",
     "dir.name": "백수경",
-    "dir.nameEn": "Baek Su-gyeong",
+    "dir.nameEn": "Baek Su-kyeong",
     "dir.role": "LINE.GYEOL 代表院長",
     "dir.quote": "尊重每張臉不同的線條。我畫的是比流行更長久、更自然的美。",
     "dir.p1": "尊重每一位客人獨特的臉部線條與眉部紋理，不過度修飾，追求多年以後依然自然的美。",
@@ -867,7 +867,7 @@
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一對一私人預約制",
     "footer.notice": "本頁施作照片包含練習作品。",
-    "footer.biz": "商號 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-gyeong）· 營業登記號 451-13-03393",
+    "footer.biz": "商號 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-kyeong）· 營業登記號 451-13-03393",
     "footer.addr": "韓國 忠清北道 忠州市 聖西2街 20，2樓1號"
   },
 
@@ -931,7 +931,7 @@
 
     "dir.label": "DIRECTOR",
     "dir.title": "Giới thiệu giám đốc",
-    "dir.name": "Baek Su-gyeong",
+    "dir.name": "Baek Su-kyeong",
     "dir.nameEn": "백수경",
     "dir.role": "Giám đốc LINE.GYEOL",
     "dir.quote": "Tôi tôn trọng đường nét riêng của mỗi khuôn mặt. Tôi vẽ nên vẻ tự nhiên bền lâu hơn xu hướng.",
@@ -940,7 +940,7 @@
     "dir.tag1": "Thiết kế riêng 1:1",
     "dir.tag2": "Phân tích tông da · xương",
     "dir.tag3": "Luyện tập liên tục",
-    "dir.photoAlt": "Baek Su-gyeong, giám đốc LINE.GYEOL",
+    "dir.photoAlt": "Baek Su-kyeong, giám đốc LINE.GYEOL",
 
     "gal.label": "GALLERY",
     "gal.title": "Không gian và tác phẩm",
@@ -1040,7 +1040,7 @@
 
     "footer.tagline": "Mày sợi tự nhiên, từng sợi một · Studio riêng tư chỉ nhận theo hẹn",
     "footer.notice": "Ảnh thực hiện trên trang có bao gồm bài luyện tập.",
-    "footer.biz": "LINE.GYEOL (라인결) · Giám đốc Baek Su-gyeong · Số đăng ký kinh doanh 451-13-03393",
+    "footer.biz": "LINE.GYEOL (라인결) · Giám đốc Baek Su-kyeong · Số đăng ký kinh doanh 451-13-03393",
     "footer.addr": "Tầng 2-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Hàn Quốc"
   }
 
