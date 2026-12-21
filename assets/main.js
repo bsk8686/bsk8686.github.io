@@ -202,7 +202,20 @@
 
   var elName = $("#bkName"), elPhone = $("#bkPhone"), elSvc = $("#bkService"),
       elDate = $("#bkDate"), elTime = $("#bkTime"), elNote = $("#bkNote"),
-      elMsg = $("#bkMessage"), copyBtn = $("#copyBtn"), status = $("#copyStatus");
+      elMsg = $("#bkMessage"), copyBtn = $("#copyBtn"), status = $("#copyStatus"),
+      elWarn = $("#bkWarn");
+
+  /* 매주 목요일은 당분간 예약 불가 — 날짜를 목요일로 고르면 안내 문구를 보여 준다 */
+  function updateDayWarn() {
+    if (!elWarn) return;
+    var iso = elDate && elDate.value;
+    var isThu = false;
+    if (iso) {
+      var d = new Date(iso + "T12:00:00");
+      isThu = !isNaN(d) && d.getDay() === 4;
+    }
+    elWarn.hidden = !isThu;
+  }
 
   /* 시간 옵션 11:00 ~ 19:00 */
   if (elTime && elTime.options.length <= 1) {
@@ -237,6 +250,7 @@
   }
   function buildMessage() {
     if (!elMsg) return;
+    updateDayWarn();
     var name = (elName && elName.value || "").trim();
     var phone = (elPhone && elPhone.value || "").trim();
     var note = (elNote && elNote.value || "").trim();
