@@ -13,8 +13,7 @@
     1) <link rel="canonical">   2) og:url / og:image 절대주소   3) JSON-LD의 "url"
   ▸ 원장님 사진은 assets/director.jpg 에 있습니다. 사진을 바꿀 때는 같은 파일 이름으로 덮어쓰면 됩니다.
      (아치 프레임 비율 600:760 에 맞춰 두었습니다.)
-  ▸ 시술 가격표(2027년 1월 오픈 50% 특가)는 가격 섹션에 반영되어 있습니다. 금액을 바꿀 때는
-     index.html의 가격 · 기타 안내 · 리뷰 이벤트 문구와 assets/i18n.js의 6개 언어를 함께 고칩니다.
+  ▸ 시술 가격표가 확정되면 가격 섹션의 <table> 행에 금액만 채우면 됩니다.
 =================================================================== -->
 
 <title>라인,결 LINE.GYEOL | 충주 초자연눈썹·헤어라인 1인 프라이빗 반영구</title>
@@ -93,10 +92,8 @@
   ],
   "hasMap": "https://www.google.com/maps/search/?api=1&query=%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%B6%A9%EC%A3%BC%EC%8B%9C%20%EC%84%B1%EC%84%9C2%EA%B8%B8%2020",
   "makesOffer": [
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "14P 머신 헤어스트록 (초자연눈썹)" }, "price": "150000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "아이라인" }, "price": "60000", "priceCurrency": "KRW" },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "헤어라인 (면적별)" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "150000", "maxPrice": "250000", "priceCurrency": "KRW" } },
-    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "미인점" }, "price": "30000", "priceCurrency": "KRW" }
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "초자연눈썹 (14P 머신 헤어스트록)" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "얼굴형 맞춤 헤어라인" } }
   ]
 }
 </script>
@@ -122,18 +119,13 @@
     },
     {
       "@type": "Question",
-      "name": "가격과 1월 오픈 혜택은 어떻게 되나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 오픈 50% 특가로 14P 머신 헤어스트록 150,000원(정가 300,000원), 아이라인 60,000원(정가 120,000원), 헤어라인 150,000~250,000원(정가 300,000~500,000원)이며 남녀 동일 적용입니다. 미인점은 30,000원(타 시술 시 20,000원), 리터치는 시술 후 2개월 내 1회 포함(기간 외 50,000원), 예약금은 5,000원(당일 방문 시 전액 환불)입니다." }
+      "name": "가격과 오픈 일정은 어떻게 되나요?",
+      "acceptedAnswer": { "@type": "Answer", "text": "2027년 1월 정식 오픈 예정이며, 시술 가격표는 오픈 전에 정리하고 있습니다. 정확한 금액과 소요 시간은 1:1 상담에서 안내드립니다." }
     },
     {
       "@type": "Question",
       "name": "외국어로도 상담할 수 있나요?",
       "acceptedAnswer": { "@type": "Answer", "text": "홈페이지는 한국어·영어·중국어(간체·번체)·일본어·베트남어로 제공됩니다. 예약 문구 도우미가 한국어와 영어 문의 문구를 함께 만들어 드리므로, 언어가 달라도 원하는 시술과 시간을 정확히 전달하실 수 있습니다." }
-    },
-    {
-      "@type": "Question",
-      "name": "리뷰 이벤트 혜택은 어떻게 되나요?",
-      "acceptedAnswer": { "@type": "Answer", "text": "네이버·당근 리뷰를 남겨 주시면 미인점 1회 무료, 다음 시술 20,000원 할인권, 당일 10,000원 반환 중 하나를 선택해 드립니다." }
     }
   ]
 }
@@ -365,80 +357,42 @@
     <div class="section-head">
       <p class="label" data-i18n="price.label">MENU</p>
       <h2 data-i18n="price.title">시술 안내</h2>
-      <p class="section-sub" data-i18n="price.sub">2027년 1월 오픈을 맞아 50% 특가로 진행합니다. 남녀 동일 적용이며, 헤어라인은 면적에 따라 금액이 달라집니다.</p>
+      <p class="section-sub" data-i18n="price.sub">2027년 1월 오픈 전, 시술 가격표를 준비하고 있습니다. 정확한 금액과 소요 시간은 1:1 상담에서 안내드립니다.</p>
     </div>
 
-    <div class="open-strip">
-      <span class="os-yr" data-i18n="price.openYr">2027. 01. OPEN</span>
-      <span class="os-sep" aria-hidden="true"></span>
-      <span class="os-main" data-i18n="price.openTxt">1월 오픈 50% 특가</span>
-      <span class="os-sep" aria-hidden="true"></span>
-      <span class="os-same" data-i18n="price.same">남녀 동일 적용</span>
-    </div>
-
-    <div class="price-table price-cards">
-      <div class="p-row">
-        <div class="p-info">
-          <h3 class="p-name" data-i18n="menu1.t">14P 머신 헤어스트록</h3>
-          <p class="p-desc" data-i18n="menu1.d">초자연눈썹 · 단일 프리미엄</p>
-        </div>
-        <div class="p-price">
-          <span class="p-was"><span data-i18n="price.was">정가</span> <s data-i18n="price.was1">300,000원</s></span>
-          <span class="p-new"><span class="p-arrow" aria-hidden="true">→</span><strong class="p-now" data-i18n="price.now1">150,000원</strong></span>
-        </div>
-      </div>
-      <div class="p-row">
-        <div class="p-info">
-          <h3 class="p-name" data-i18n="menu2.t">아이라인</h3>
-          <p class="p-desc" data-i18n="menu2.d">1:1 맞춤 디자인</p>
-        </div>
-        <div class="p-price">
-          <span class="p-was"><span data-i18n="price.was">정가</span> <s data-i18n="price.was2">120,000원</s></span>
-          <span class="p-new"><span class="p-arrow" aria-hidden="true">→</span><strong class="p-now" data-i18n="price.now2">60,000원</strong></span>
-        </div>
-      </div>
-      <div class="p-row">
-        <div class="p-info">
-          <h3 class="p-name" data-i18n="menu3.t">헤어라인</h3>
-          <p class="p-desc" data-i18n="menu3.d">면적별 · 1:1 맞춤 디자인</p>
-        </div>
-        <div class="p-price">
-          <span class="p-was"><span data-i18n="price.was">정가</span> <s data-i18n="price.was3">300,000~500,000원</s></span>
-          <span class="p-new"><span class="p-arrow" aria-hidden="true">→</span><strong class="p-now" data-i18n="price.now3">150,000~250,000원</strong></span>
-        </div>
-      </div>
-    </div>
-
-    <div class="price-extra">
-      <div class="pe-col pe-guide">
-        <p class="label" data-i18n="guide.label">GUIDE</p>
-        <h3 class="pe-title" data-i18n="guide.title">기타 안내</h3>
-        <dl class="guide-list">
-          <div class="g-row">
-            <dt><span data-i18n="guide1.t">미인점</span><small data-i18n="guide1.s">50% 할인 제외</small></dt>
-            <dd><strong data-i18n="guide1.v">30,000원</strong><span data-i18n="guide1.n">타 시술 시 20,000원</span></dd>
-          </div>
-          <div class="g-row">
-            <dt><span data-i18n="guide2.t">리터치</span></dt>
-            <dd><strong data-i18n="guide2.v">시술 후 2개월 내 1회 포함</strong><span data-i18n="guide2.n">기간 외 50,000원</span></dd>
-          </div>
-          <div class="g-row">
-            <dt><span data-i18n="guide3.t">예약금</span></dt>
-            <dd><strong data-i18n="guide3.v">5,000원</strong><span data-i18n="guide3.n">당일 방문 시 전액 환불</span></dd>
-          </div>
-        </dl>
-      </div>
-      <div class="pe-col pe-review">
-        <p class="label" data-i18n="rv.label">REVIEW EVENT</p>
-        <h3 class="pe-title"><span data-i18n="rv.title">네이버 · 당근 리뷰 이벤트</span> <em data-i18n="rv.pick">택 1</em></h3>
-        <ol class="rv-list">
-          <li><span class="rv-no">1</span><span data-i18n="rv1">미인점 1회 무료</span></li>
-          <li><span class="rv-no">2</span><span data-i18n="rv2">다음 시술 20,000원 할인권</span></li>
-          <li><span class="rv-no">3</span><span data-i18n="rv3">당일 10,000원 반환</span></li>
-        </ol>
-      </div>
-    </div>
-    <p class="note" data-i18n="price.note">시술 범위와 리터치 주기는 피부 상태와 디자인에 따라 달라질 수 있습니다. 예약 및 상담은 카카오톡·인스타그램으로 받습니다.</p>
+    <!-- 가격 확정 시: 각 행의 .price-val 안에 "150,000원" 처럼 금액을 넣고 data-i18n 속성을 지우면 됩니다. -->
+    <table class="price-table">
+      <thead>
+        <tr>
+          <th scope="col" data-i18n="price.col1">시술</th>
+          <th scope="col" data-i18n="price.col2">내용</th>
+          <th scope="col" data-i18n="price.col3">가격</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" data-i18n="menu1.t">초자연눈썹</th>
+          <td data-i18n="menu1.d">14P 머신 헤어스트록 · 눈썹 결 디자인</td>
+          <td class="price-val" data-i18n="price.tbd">상담 시 안내</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="menu2.t">얼굴형 맞춤 헤어라인</th>
+          <td data-i18n="menu2.d">이마선·헤어라인 경계 보완</td>
+          <td class="price-val" data-i18n="price.tbd">상담 시 안내</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="menu3.t">리터치</th>
+          <td data-i18n="menu3.d">1차 시술 후 결 정돈</td>
+          <td class="price-val" data-i18n="price.tbd">상담 시 안내</td>
+        </tr>
+        <tr>
+          <th scope="row" data-i18n="menu4.t">1:1 디자인 상담</th>
+          <td data-i18n="menu4.d">피부톤·골격·얼굴형 분석 후 방향 상담</td>
+          <td class="price-val" data-i18n="price.tbd">상담 시 안내</td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="note" data-i18n="price.note">시술 범위와 리터치 주기는 피부 상태와 디자인에 따라 달라질 수 있습니다. 예약금·취소 규정은 오픈 전에 함께 안내드립니다.</p>
   </div>
 </section>
 
@@ -602,16 +556,12 @@
         <p data-i18n="faq.a3">성서동공영주차장에서 도보 3분, 관아골상가 주차장(CU 앞 횡단보도 건너)에서 도보 1분 거리입니다.</p>
       </details>
       <details>
-        <summary data-i18n="faq.q4">가격과 1월 오픈 혜택은 어떻게 되나요?</summary>
-        <p data-i18n="faq.a4">2027년 1월 오픈 50% 특가로 14P 머신 헤어스트록 150,000원(정가 300,000원), 아이라인 60,000원(정가 120,000원), 헤어라인 150,000~250,000원(정가 300,000~500,000원)이며 남녀 동일 적용입니다. 미인점은 30,000원(타 시술 시 20,000원), 리터치는 시술 후 2개월 내 1회 포함(기간 외 50,000원), 예약금은 5,000원(당일 방문 시 전액 환불)입니다.</p>
+        <summary data-i18n="faq.q4">가격과 오픈 일정은 어떻게 되나요?</summary>
+        <p data-i18n="faq.a4">2027년 1월 정식 오픈 예정이며, 시술 가격표는 오픈 전에 정리하고 있습니다. 정확한 금액과 소요 시간은 1:1 상담에서 안내드립니다.</p>
       </details>
       <details>
         <summary data-i18n="faq.q5">외국어로도 상담할 수 있나요?</summary>
         <p data-i18n="faq.a5">홈페이지는 한국어·영어·중국어(간체·번체)·일본어·베트남어로 제공됩니다. 예약 문구 도우미가 한국어와 영어 문의 문구를 함께 만들어 드리므로, 언어가 달라도 원하는 시술과 시간을 정확히 전달하실 수 있습니다.</p>
-      </details>
-      <details>
-        <summary data-i18n="faq.q6">리뷰 이벤트 혜택은 어떻게 되나요?</summary>
-        <p data-i18n="faq.a6">네이버·당근 리뷰를 남겨 주시면 미인점 1회 무료, 다음 시술 20,000원 할인권, 당일 10,000원 반환 중 하나를 선택해 드립니다.</p>
       </details>
     </div>
   </div>
