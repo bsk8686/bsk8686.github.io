@@ -308,12 +308,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 .ch-alt a{color:var(--muted);border-bottom:1px solid var(--line);padding-bottom:2px}
 .ch-alt a:hover{color:var(--gold-deep);border-color:var(--gold)}
 
-.book-notice{
-  margin:18px 0 0;padding:13px 17px;text-align:left;
-  background:var(--ivory-2);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:2px;
-  font-size:.86rem;line-height:1.75;color:var(--ink);
-}
-
 .helper{background:var(--white);border:1px solid var(--line);border-radius:3px;padding:clamp(24px,3.6vw,46px)}
 .helper-head{max-width:38em;margin-bottom:28px}
 .helper-head h3{font-size:clamp(1.1rem,1.7vw,1.4rem);margin-bottom:10px}
@@ -338,7 +332,6 @@ ul,ol{margin:0;padding:0;list-style:none}
 }
 .fields input::placeholder,.fields textarea::placeholder{color:#B9AFA2}
 .fields textarea{resize:vertical;line-height:1.7}
-.field-warn{font-size:.76rem;line-height:1.55;letter-spacing:0;color:#A3543E}
 .helper-out{display:flex;flex-direction:column}
 .out-label{font-size:.8rem;letter-spacing:.04em;color:var(--muted);margin-bottom:7px}
 #bkMessage{
