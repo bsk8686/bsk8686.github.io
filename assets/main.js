@@ -87,6 +87,8 @@
     if (ogd) ogd.setAttribute("content", t("meta.desc"));
     var twt = $('meta[name="twitter:title"]');
     if (twt) twt.setAttribute("content", t("meta.title"));
+    var twd = $('meta[name="twitter:description"]');
+    if (twd) twd.setAttribute("content", t("meta.desc"));
 
     $$(".lang button").forEach(function (b) {
       var on = b.getAttribute("data-lang") === lang;
