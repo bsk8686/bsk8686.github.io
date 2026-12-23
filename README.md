@@ -42,7 +42,7 @@ website/
 | 바꾸고 싶은 것 | 위치 |
 |---|---|
 | 원장님 사진 | `assets/director.jpg` 를 같은 이름으로 덮어쓰면 됩니다. (아치 틀 비율 600:760) |
-| 시술 가격 | `index.html` 가격 표의 `<td class="price-val" data-i18n="price.tbd">상담 시 안내</td>` → 금액 입력 + `data-i18n` 속성 삭제 |
+| 시술 가격 | `index.html`의 가격 섹션(금액·기타 안내·리뷰 이벤트)과 `assets/i18n.js`의 `price.*`·`menu*`·`guide*`·`rv*` 문구를 6개 언어 함께 수정 |
 | 문구 수정 | `assets/i18n.js` (같은 key를 6개 언어에서 함께 고치면 됩니다) |
 | 카카오톡·인스타 링크 | `index.html`의 `https://pf.kakao.com/_XxhFvX/chat`, `https://ig.me/m/line.gyeol` |
 | 전화번호·주소·영업시간 | `index.html` + `assets/i18n.js`의 `loc.*` 문구 |
@@ -60,6 +60,5 @@ website/
 
 ## 아직 남은 일
 
-- 시술 가격표 확정 후 표 채우기
 - 공개 주소(도메인) 확정 후 canonical·OG·sitemap 주소 갱신
 - 구글 서치 콘솔·네이버 서치어드바이저에 사이트 등록(주소 확정 후)

@@ -174,7 +174,7 @@
   /* ---------- scroll reveal ---------- */
   var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduce && "IntersectionObserver" in window) {
-    var targets = $$(".section-head, .card, .steps li, .channel, .helper, .g-lead, .g-item, .info > div, .price-table, .portrait, .seal-img, .pull");
+    var targets = $$(".section-head, .card, .steps li, .channel, .helper, .g-lead, .g-item, .info > div, .open-strip, .price-cards, .price-extra, .portrait, .seal-img, .pull");
     targets.forEach(function (el) {
       el.classList.add("reveal");
     });
@@ -197,6 +197,7 @@
      ============================================================ */
   var SVC = {
     brows:    { ko: "초자연눈썹 (14P 머신 헤어스트록)", en: "Natural hairstroke brows (14-pin machine)" },
+    eyeliner: { ko: "아이라인",                           en: "Eyeliner" },
     hairline: { ko: "얼굴형 맞춤 헤어라인",             en: "Custom hairline" },
     residue:  { ko: "눈썹 잔흔제거",                     en: "Eyebrow pigment residue removal" },
     retouch:  { ko: "리터치",                            en: "Touch-up" },
