@@ -201,7 +201,9 @@
     brows:    { ko: "초자연눈썹 (14P 머신 헤어스트록)", en: "Natural hairstroke brows (14-pin machine)" },
     eyeliner: { ko: "아이라인",                           en: "Eyeliner" },
     hairline: { ko: "얼굴형 맞춤 헤어라인",             en: "Custom hairline" },
-    residue:  { ko: "눈썹 잔흔제거",                     en: "Eyebrow pigment residue removal" },
+    residue:  { ko: "눈썹 잔흔제거 (1회)",                en: "Eyebrow pigment residue removal (1 session)" },
+    residue3: { ko: "눈썹 잔흔제거 3회 패키지",            en: "Eyebrow pigment residue removal — 3-session package" },
+    residue5: { ko: "눈썹 잔흔제거 5회 패키지",            en: "Eyebrow pigment residue removal — 5-session package" },
     retouch:  { ko: "리터치",                            en: "Touch-up" },
     consult:  { ko: "상담 후 결정",                      en: "Consultation first, then decide" }
   };

@@ -288,6 +288,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .open-strip .os-main{font-family:var(--serif);font-size:1rem;letter-spacing:.08em}
 .open-strip .os-same{font-size:.78rem;letter-spacing:.08em;color:rgba(251,247,241,.75)}
 .price-cards{margin-top:14px;border-top:1px solid var(--gold-soft);border-bottom:1px solid var(--line)}
+.p-row-pkg .p-name{font-size:1.08rem}
+.price-perk{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px;padding:14px 20px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:3px;text-align:center}
+.price-perk .pp-tag{font-family:var(--serif);font-weight:500;font-size:.86rem;color:var(--gold-deep);letter-spacing:.08em;white-space:nowrap}
+.price-perk .pp-txt{font-size:.95rem;color:var(--ink);letter-spacing:.02em;line-height:1.6}
 .p-row{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:22px 6px;border-bottom:1px solid var(--line)}
 .p-row:last-child{border-bottom:0}
 .p-info{min-width:0}
