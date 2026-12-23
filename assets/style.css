@@ -287,6 +287,9 @@ ul,ol{margin:0;padding:0;list-style:none}
 .open-strip .os-sep{width:1px;height:14px;background:rgba(214,187,141,.5)}
 .open-strip .os-main{font-family:var(--serif);font-size:1rem;letter-spacing:.08em}
 .open-strip .os-same{font-size:.78rem;letter-spacing:.08em;color:rgba(251,247,241,.75)}
+.price-anchor{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:10px 0 0;padding:10px 16px;background:var(--white);border:1px solid rgba(185,147,90,.45);border-left:3px solid var(--gold);border-radius:2px;text-align:center}
+.price-anchor .pa-tag{font-family:var(--latin);font-size:.72rem;letter-spacing:.2em;color:var(--gold-deep);white-space:nowrap}
+.price-anchor .pa-txt{font-size:.86rem;color:var(--ink);letter-spacing:.01em;line-height:1.6}
 .price-cards{margin-top:14px;border-top:1px solid var(--gold-soft);border-bottom:1px solid var(--line)}
 .p-row-pkg .p-name{font-size:1.08rem}
 .price-perk{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:16px;padding:14px 20px;background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:3px;text-align:center}
@@ -316,6 +319,10 @@ ul,ol{margin:0;padding:0;list-style:none}
 .g-row dd{margin:0;text-align:right;font-size:.82rem;color:var(--muted);line-height:1.5}
 .g-row dd strong{display:block;font-family:var(--serif);font-weight:500;font-size:1rem;color:var(--gold-deep);letter-spacing:-.005em}
 .g-row dd span{display:block;font-size:.76rem;color:var(--muted);margin-top:2px}
+.g-row.retouch{flex-direction:column;align-items:flex-start;gap:3px;padding:11px 12px;border-left:3px solid var(--gold);background:rgba(185,147,90,.07)}
+.g-row.retouch dd{text-align:left}
+.g-row.retouch dd strong{font-size:.95rem;line-height:1.45;color:var(--gold-deep)}
+.g-row.retouch dd span{font-size:.74rem;margin-top:3px}
 .rv-list{display:grid;gap:10px;margin:0}
 .rv-list li{display:flex;align-items:center;gap:11px;font-size:.9rem;color:var(--ink);line-height:1.5}
 .rv-no{width:24px;height:24px;border-radius:50%;border:1px solid var(--gold-soft);color:var(--gold-deep);font-family:var(--latin);font-size:.8rem;display:grid;place-items:center;flex:0 0 auto}
@@ -525,6 +532,8 @@ ul,ol{margin:0;padding:0;list-style:none}
   .p-new{gap:8px}
   .p-now{font-size:1.36rem}
   .price-extra{grid-template-columns:1fr;margin-top:26px}
+  .price-anchor{gap:2px 8px;padding:9px 12px}
+  .price-anchor .pa-txt{font-size:.8rem}
   .info>div{grid-template-columns:1fr;gap:4px}
   .info dt{padding-top:0}
   .f-bottom{flex-direction:column}
