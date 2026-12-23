@@ -8,8 +8,9 @@
 
   /* ------------------------------ 한국어 ------------------------------ */
   ko: {
-    "meta.title": "라인,결 LINE.GYEOL | 충주 초자연눈썹·헤어라인 1인 프라이빗 반영구",
-    "meta.desc": "충북 충주시 성서동, 1인 프라이빗 반영구 스튜디오 라인,결. 14P 머신 헤어스트록으로 한 올 한 올 결을 살리는 초자연눈썹과 얼굴형 맞춤 헤어라인. 100% 예약제 · 2027년 1월 오픈 예정.",
+    "meta.title": "라인,결 LINE.GYEOL | 충주 초자연눈썹·헤어라인·눈썹 잔흔제거 1인 프라이빗 반영구",
+    "meta.desc": "충북 충주시 성서동, 1인 프라이빗 반영구 스튜디오 라인,결. 14P 머신 헤어스트록으로 한 올 한 올 결을 살리는 초자연눈썹과 얼굴형 맞춤 헤어라인, 눈썹 잔흔제거. 100% 예약제 · 2027년 1월 15일 오픈 예정.",
+    "meta.keywords": "충주 반영구, 충주 눈썹문신, 충주 초자연눈썹, 충주 헤어라인, 충주 눈썹 잔흔제거, 충주 잔흔제거, 눈썹 잔흔제거, 잔흔제거, 성서동 반영구, 라인결, LINE.GYEOL, Chungju semi-permanent makeup, Chungju brows, hairstroke brows Korea, Chungju eyebrow pigment removal, eyebrow residue removal",
     "a11y.skip": "본문 바로가기",
     "a11y.lang": "언어 선택",
     "a11y.menu": "메뉴",
@@ -33,7 +34,7 @@
     "hero.fact1": "1인 프라이빗",
     "hero.fact2": "100% 예약제",
     "hero.fact3": "14P 헤어스트록",
-    "hero.open": "2027년 1월 정식 오픈 예정",
+    "hero.open": "2027년 1월 15일 정식 오픈 예정",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "선(Line)과 결(Gyeol)",
@@ -52,6 +53,8 @@
     "sig3.d": "이마선과 헤어라인의 경계를 결에 맞춰 보완합니다. 그어 놓은 선이 아니라 머리카락이 자연스럽게 이어지는 듯한 디자인입니다.",
     "sig4.t": "1:1 프라이빗 예약제",
     "sig4.d": "다른 고객과 동선이 겹치지 않는 1인 공간에서, 피부톤·골격·얼굴형을 분석한 뒤 충분한 상담으로 디자인을 확정합니다.",
+    "sig5.t": "눈썹 잔흔제거",
+    "sig5.d": "예전 시술로 남은 옅은 회색·붉은 기 같은 눈썹 잔흔을 정리하고, 본래 눈썹 결에 맞춰 자연스럽게 정돈합니다. 잔흔의 상태와 피부에 따라 방법이 달라지므로 1:1 상담 후 진행합니다.",
 
     "proc.label": "PROCESS",
     "proc.title": "예약부터 애프터케어까지",
@@ -104,6 +107,8 @@
     "menu3.d": "1차 시술 후 결 정돈",
     "menu4.t": "1:1 디자인 상담",
     "menu4.d": "피부톤·골격·얼굴형 분석 후 방향 상담",
+    "menu5.t": "눈썹 잔흔제거",
+    "menu5.d": "이전 시술 잔흔 정리 · 본래 결에 맞춘 디자인",
 
     "book.label": "RESERVATION",
     "book.title": "예약하기",
@@ -143,12 +148,13 @@
     "svc.hairline": "헤어라인",
     "svc.retouch": "리터치",
     "svc.consult": "상담 후 결정",
+    "svc.residue": "눈썹 잔흔제거",
 
     "loc.label": "VISIT",
     "loc.title": "오시는 길",
     "loc.addressT": "주소",
-    "loc.addrKo": "충청북도 충주시 성서2길 20, 2층 1호 (성서동)",
-    "loc.addrEn": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
+    "loc.addrKo": "충청북도 충주시 성서2길 20, 2층 (성서동)",
+    "loc.addrEn": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
     "loc.hoursT": "영업시간",
     "loc.hours": "월–토 11:00–21:00 (일요일 휴무)",
     "loc.phoneT": "전화",
@@ -169,20 +175,23 @@
     "faq.q3": "주차는 어디에 하면 되나요?",
     "faq.a3": "성서동공영주차장에서 도보 3분, 관아골상가 주차장(CU 앞 횡단보도 건너)에서 도보 1분 거리입니다.",
     "faq.q4": "가격과 오픈 일정은 어떻게 되나요?",
-    "faq.a4": "2027년 1월 정식 오픈 예정이며, 시술 가격표는 오픈 전에 정리하고 있습니다. 정확한 금액과 소요 시간은 1:1 상담에서 안내드립니다.",
+    "faq.a4": "2027년 1월 15일 정식 오픈 예정이며, 시술 가격표는 오픈 전에 정리하고 있습니다. 정확한 금액과 소요 시간은 1:1 상담에서 안내드립니다.",
     "faq.q5": "외국어로도 상담할 수 있나요?",
     "faq.a5": "홈페이지는 한국어·영어·중국어(간체·번체)·일본어·베트남어로 제공됩니다. 예약 문구 도우미가 한국어와 영어 문의 문구를 함께 만들어 드리므로, 언어가 달라도 원하는 시술과 시간을 정확히 전달하실 수 있습니다.",
+    "faq.q6": "눈썹 잔흔제거는 어떤 시술인가요?",
+    "faq.a6": "예전 시술로 남은 옅은 회색·붉은 기 같은 눈썹 잔흔을 정리하고, 본래 눈썹 결에 맞춰 자연스럽게 정돈하는 시술입니다. 잔흔의 상태와 피부에 따라 방법이 달라지므로, 1:1 상담에서 상태를 함께 확인한 뒤 방향을 정합니다.",
 
     "footer.tagline": "한 올 한 올 결을 살리는 초자연눈썹 · 100% 1인 프라이빗 예약제",
     "footer.notice": "본 페이지의 시술 사진은 연습 모형 작업을 포함합니다.",
     "footer.biz": "상호 라인결 · 대표 백수경 · 사업자등록번호 451-13-03393",
-    "footer.addr": "충청북도 충주시 성서2길 20, 2층 1호 (성서동)"
+    "footer.addr": "충청북도 충주시 성서2길 20, 2층 (성서동)"
   },
 
   /* ------------------------------ English ------------------------------ */
   en: {
-    "meta.title": "LINE.GYEOL | Natural Hairstroke Brows & Hairline — Private 1:1 Studio in Chungju, Korea",
-    "meta.desc": "LINE.GYEOL is a one-guest private semi-permanent makeup studio in Seongseo-dong, Chungju, Korea. Hairstroke brows drawn hair by hair with a 14-pin machine and hairline shaped to your face. By appointment only — opening January 2027.",
+    "meta.title": "LINE.GYEOL | Hairstroke Brows, Hairline & Eyebrow Residue Removal — Private 1:1 Studio in Chungju, Korea",
+    "meta.desc": "LINE.GYEOL is a one-guest private semi-permanent makeup studio in Seongseo-dong, Chungju, Korea. Hairstroke brows drawn hair by hair with a 14-pin machine, hairline shaped to your face, and eyebrow pigment residue removal. By appointment only — opening January 15, 2027.",
+    "meta.keywords": "Chungju semi-permanent makeup, Chungju brows, hairstroke brows Korea, eyebrow pigment removal, eyebrow residue removal, old eyebrow residue removal, eyebrow correction, Chungju beauty studio, LINE.GYEOL",
     "a11y.skip": "Skip to content",
     "a11y.lang": "Select language",
     "a11y.menu": "Menu",
@@ -206,7 +215,7 @@
     "hero.fact1": "Private, one guest",
     "hero.fact2": "By appointment only",
     "hero.fact3": "14-pin hairstroke",
-    "hero.open": "Opening January 2027",
+    "hero.open": "Opening January 15, 2027",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "Line and grain",
@@ -225,6 +234,8 @@
     "sig3.d": "The border between forehead and hairline is softened along your grain — no drawn-on edge, just hair that appears to continue.",
     "sig4.t": "Private 1:1 appointments",
     "sig4.d": "In a single-guest space with no shared traffic, we analyse skin tone, bone structure and face shape, then settle the design through a full consultation.",
+    "sig5.t": "Eyebrow pigment residue removal",
+    "sig5.d": "We even out old brow pigment residue — the faint grey or reddish cast left from earlier work — and refine the brow along its natural hair grain. Because the right method depends on the residue and your skin, we decide the plan after a 1:1 consultation.",
 
     "proc.label": "PROCESS",
     "proc.title": "From first message to aftercare",
@@ -277,6 +288,8 @@
     "menu3.d": "Grain and density evened out after the first session",
     "menu4.t": "1:1 design consultation",
     "menu4.d": "Skin tone, bone structure and face shape reviewed",
+    "menu5.t": "Eyebrow pigment residue removal",
+    "menu5.d": "Old brow residue evened out · design along your natural grain",
 
     "book.label": "RESERVATION",
     "book.title": "Booking",
@@ -316,12 +329,13 @@
     "svc.hairline": "Hairline",
     "svc.retouch": "Touch-up",
     "svc.consult": "Decide after consultation",
+    "svc.residue": "Eyebrow residue removal",
 
     "loc.label": "VISIT",
     "loc.title": "Visit",
     "loc.addressT": "Address",
-    "loc.addrKo": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
-    "loc.addrEn": "충청북도 충주시 성서2길 20, 2층 1호 (성서동)",
+    "loc.addrKo": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
+    "loc.addrEn": "충청북도 충주시 성서2길 20, 2층 (성서동)",
     "loc.hoursT": "Hours",
     "loc.hours": "Mon–Sat 11:00–21:00 (closed Sundays)",
     "loc.phoneT": "Phone",
@@ -342,20 +356,23 @@
     "faq.q3": "Where can I park?",
     "faq.a3": "The Seongseo-dong public car park is a 3-minute walk away, and the Gwanagol shopping car park (across the crossing in front of CU) is 1 minute away.",
     "faq.q4": "What about prices and the opening date?",
-    "faq.a4": "We open in January 2027, and the treatment price list is being prepared before then. Exact prices and duration are given during your 1:1 consultation.",
+    "faq.a4": "We open on January 15, 2027, and the treatment price list is being prepared before then. Exact prices and duration are given during your 1:1 consultation.",
     "faq.q5": "Can I be assisted in a language other than Korean?",
     "faq.a5": "This site is available in Korean, English, Chinese (simplified and traditional), Japanese and Vietnamese. The message builder writes your enquiry in both Korean and English, so your treatment and preferred time reach us exactly as intended.",
+    "faq.q6": "What is eyebrow pigment residue removal?",
+    "faq.a6": "It evens out the faint grey or reddish pigment residue left from a previous brow treatment and refines the brow along its natural hair grain. The right method depends on the residue and your skin, so we look at the brow together in a 1:1 consultation and then decide the direction.",
 
     "footer.tagline": "Hairstroke brows, hair by hair · a private 1:1 studio, by appointment only",
     "footer.notice": "Treatment photographs on this page include practice work.",
     "footer.biz": "LINE.GYEOL (라인결) · Director Baek Su-kyeong · Business registration no. 451-13-03393",
-    "footer.addr": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Korea"
+    "footer.addr": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Korea"
   },
 
   /* ------------------------------ 中文（简体） ------------------------------ */
   "zh-CN": {
-    "meta.title": "LINE.GYEOL 线,结｜忠州 自然线条眉·发际线 一对一私人半永久工作室",
-    "meta.desc": "位于韩国忠州市圣西洞的一对一私人半永久工作室 LINE.GYEOL（线,结）。以14针机器线条眉技法，做出如原生眉毛般自然的效果，并可按脸型设计发际线。100%预约制，2027年1月开业。",
+    "meta.title": "LINE.GYEOL 线,结｜忠州 自然线条眉·发际线·眉部残留色去除 一对一私人半永久工作室",
+    "meta.desc": "位于韩国忠州市圣西洞的一对一私人半永久工作室 LINE.GYEOL（线,结）。以14针机器线条眉技法，做出如原生眉毛般自然的效果，并可按脸型设计发际线，同时提供眉部残留色去除（旧眉残留色整理与改眉）。100%预约制，2027年1月15日开业。",
+    "meta.keywords": "忠州半永久, 忠州眉毛, 韩国半永久, 线条眉, 发际线, 眉部残留色去除, 眉部残留色, 改眉, 旧眉修正, 忠州美容, LINE.GYEOL",
     "a11y.skip": "跳到正文",
     "a11y.lang": "选择语言",
     "a11y.menu": "菜单",
@@ -379,7 +396,7 @@
     "hero.fact1": "一对一私人",
     "hero.fact2": "100%预约制",
     "hero.fact3": "14针线条眉",
-    "hero.open": "2027年1月正式开业",
+    "hero.open": "2027年1月15日正式开业",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "线（Line）与纹理（Gyeol）",
@@ -398,6 +415,8 @@
     "sig3.d": "顺着纹理修饰额头与发际线的边界。不是画上去的线，而是发丝自然衔接的效果。",
     "sig4.t": "一对一私人预约制",
     "sig4.d": "在不与其他客人交错的独立空间里，分析肤色、骨相与脸型，经过充分沟通后确定设计。",
+    "sig5.t": "眉部残留色去除",
+    "sig5.d": "整理以往纹绣留下的淡灰、发红等眉部残留色，并顺着原生眉流自然修饰。残留情况与肤质不同，方法也不同，因此会在一对一沟通后决定方案。",
 
     "proc.label": "PROCESS",
     "proc.title": "从预约到术后护理",
@@ -450,6 +469,8 @@
     "menu3.d": "首次施术后整理纹理",
     "menu4.t": "一对一设计沟通",
     "menu4.d": "分析肤色、骨相与脸型后沟通方向",
+    "menu5.t": "眉部残留色去除",
+    "menu5.d": "整理旧眉残留色 · 顺着原生眉流设计",
 
     "book.label": "RESERVATION",
     "book.title": "预约",
@@ -489,12 +510,13 @@
     "svc.hairline": "发际线",
     "svc.retouch": "补色",
     "svc.consult": "沟通后决定",
+    "svc.residue": "眉部残留色去除",
 
     "loc.label": "VISIT",
     "loc.title": "位置",
     "loc.addressT": "地址",
-    "loc.addrKo": "韩国 忠清北道 忠州市 圣西2街 20，2层1号（圣西洞）",
-    "loc.addrEn": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
+    "loc.addrKo": "韩国 忠清北道 忠州市 圣西2街 20，2层（圣西洞）",
+    "loc.addrEn": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
     "loc.hoursT": "营业时间",
     "loc.hours": "周一至周六 11:00–21:00（周日休息）",
     "loc.phoneT": "电话",
@@ -515,20 +537,23 @@
     "faq.q3": "在哪里停车？",
     "faq.a3": "圣西洞公共停车场步行3分钟，官衙谷商街停车场（CU便利店前过人行横道）步行1分钟。",
     "faq.q4": "价格和开业时间是？",
-    "faq.a4": "预定2027年1月开业，价目表正在准备中。具体金额与所需时间将在沟通时告知。",
+    "faq.a4": "预定2027年1月15日正式开业，价目表正在准备中。具体金额与所需时间将在沟通时告知。",
     "faq.q5": "可以用其他语言沟通吗？",
     "faq.a5": "本网站提供韩语、英语、中文（简体·繁体）、日语和越南语。预约文字生成器会同时生成韩语和英语，因此即使语言不同，也能准确传达想要的项目和时间。",
+    "faq.q6": "眉部残留色去除是什么项目？",
+    "faq.a6": "这是整理以往施术留下的淡灰、泛红等眉部残留色，并顺着原生眉流自然修饰的项目。残留情况与肤质不同，处理方式也不同，会在一对一沟通中一起确认眉部状态后再决定方向。",
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一对一私人预约制",
     "footer.notice": "本页施术照片包含练习作品。",
     "footer.biz": "商号 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-kyeong）· 营业执照号 451-13-03393",
-    "footer.addr": "韩国 忠清北道 忠州市 圣西2街 20，2层1号"
+    "footer.addr": "韩国 忠清北道 忠州市 圣西2街 20，2层"
   },
 
   /* ------------------------------ 日本語 ------------------------------ */
   ja: {
-    "meta.title": "LINE.GYEOL ライン,ギョル｜忠州 自然な眉のヘアストローク・ヘアライン 完全予約制プライベートサロン",
-    "meta.desc": "韓国・忠州（チュンジュ）聖西洞の完全予約制プライベート半永久サロン「ライン,ギョル」。14本針のマシンヘアストロークで、自眉のように自然な眉と顔の形に合わせたヘアラインを。2027年1月オープン予定。",
+    "meta.title": "LINE.GYEOL ライン,ギョル｜忠州 自然なヘアストローク眉・ヘアライン・眉毛の残り色素除去 完全予約制プライベートサロン",
+    "meta.desc": "韓国・忠州（チュンジュ）聖西洞の完全予約制プライベート半永久サロン「ライン,ギョル」。14本針のマシンヘアストロークで、自眉のように自然な眉と顔の形に合わせたヘアライン、眉毛の残り色素除去を。2027年1月15日オープン予定。",
+    "meta.keywords": "忠州 半永久, 忠州 眉, 韓国 ヘアストローク, 眉毛 残り色素除去, 眉 残り色素, 色素除去, ヘアライン, プライベートサロン, LINE.GYEOL",
     "a11y.skip": "本文へスキップ",
     "a11y.lang": "言語を選択",
     "a11y.menu": "メニュー",
@@ -552,7 +577,7 @@
     "hero.fact1": "完全個室",
     "hero.fact2": "100%予約制",
     "hero.fact3": "14本針ヘアストローク",
-    "hero.open": "2027年1月オープン予定",
+    "hero.open": "2027年1月15日オープン予定",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "線（ライン）と質感（ギョル）",
@@ -571,6 +596,8 @@
     "sig3.d": "額と生え際の境目を質感に合わせて整えます。引いた線ではなく、髪が自然につながるように見えるデザインです。",
     "sig4.t": "1対1の完全予約制",
     "sig4.d": "他のお客様と動線が重ならない個室で、肌の色・骨格・顔の形を診て、十分なカウンセリングのうえでデザインを決めます。",
+    "sig5.t": "眉毛の残り色素除去",
+    "sig5.d": "以前の施術で残った薄いグレーや赤みなどの眉の残り色素を整え、本来の眉の流れに沿って自然に仕上げます。残り色素の状態や肌によって方法が変わるため、1対1のカウンセリングのうえで進めます。",
 
     "proc.label": "PROCESS",
     "proc.title": "ご予約からアフターケアまで",
@@ -623,6 +650,8 @@
     "menu3.d": "初回施術後の質感を整える",
     "menu4.t": "1対1デザインカウンセリング",
     "menu4.d": "肌の色・骨格・顔の形を分析してご相談",
+    "menu5.t": "眉毛の残り色素除去",
+    "menu5.d": "以前の施術の残り色素を整える・本来の流れに合わせたデザイン",
 
     "book.label": "RESERVATION",
     "book.title": "ご予約",
@@ -662,12 +691,13 @@
     "svc.hairline": "ヘアライン",
     "svc.retouch": "リタッチ",
     "svc.consult": "相談して決める",
+    "svc.residue": "眉毛の残り色素除去",
 
     "loc.label": "VISIT",
     "loc.title": "アクセス",
     "loc.addressT": "住所",
-    "loc.addrKo": "韓国 忠清北道 忠州市 聖西2キル 20、2階1号（聖西洞）",
-    "loc.addrEn": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
+    "loc.addrKo": "韓国 忠清北道 忠州市 聖西2キル 20、2階（聖西洞）",
+    "loc.addrEn": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
     "loc.hoursT": "営業時間",
     "loc.hours": "月〜土 11:00〜21:00（日曜定休）",
     "loc.phoneT": "電話",
@@ -688,20 +718,23 @@
     "faq.q3": "駐車場はどこですか？",
     "faq.a3": "聖西洞公共駐車場から徒歩3分、クァナゴル商店街駐車場（CU前の横断歩道の向かい）から徒歩1分です。",
     "faq.q4": "料金とオープン時期は？",
-    "faq.a4": "2027年1月オープン予定で、価格表はオープン前に整えています。正確な料金と所要時間はカウンセリングでご案内します。",
+    "faq.a4": "2027年1月15日オープン予定で、価格表はオープン前に整えています。正確な料金と所要時間はカウンセリングでご案内します。",
     "faq.q5": "韓国語以外でも相談できますか？",
     "faq.a5": "このサイトは韓国語・英語・中国語（簡体・繁体）・日本語・ベトナム語でご覧いただけます。お問い合わせ文は韓国語と英語で同時に作られるため、言葉が違ってもご希望のメニューと時間を正確に伝えられます。",
+    "faq.q6": "眉毛の残り色素除去とはどのような施術ですか？",
+    "faq.a6": "以前の施術で残った薄いグレーや赤みなどの眉の残り色素を整え、本来の眉の流れに沿って自然に整える施術です。残り色素の状態や肌によって方法が変わるので、1対1のカウンセリングで眉の状態を確認してから方向を決めます。",
 
     "footer.tagline": "一本一本、生え際の流れを活かす眉 · 完全予約制のプライベートサロン",
     "footer.notice": "本ページの写真には練習作品が含まれます。",
     "footer.biz": "商号 라인결（LINE.GYEOL）・代表 ペク・スギョン・事業者登録番号 451-13-03393",
-    "footer.addr": "韓国 忠清北道 忠州市 聖西2キル 20、2階1号"
+    "footer.addr": "韓国 忠清北道 忠州市 聖西2キル 20、2階"
   },
 
   /* ------------------------------ 中文（繁體） ------------------------------ */
   "zh-TW": {
-    "meta.title": "LINE.GYEOL 線,結｜忠州 自然線條眉·髮際線 一對一私人半永久工作室",
-    "meta.desc": "位於韓國忠州市聖西洞的一對一私人半永久工作室 LINE.GYEOL（線,結）。以14針機器線條眉技法，做出如原生眉毛般自然的效果，並可依臉型設計髮際線。100%預約制，2027年1月開幕。",
+    "meta.title": "LINE.GYEOL 線,結｜忠州 自然線條眉·髮際線·眉部殘留色去除 一對一私人半永久工作室",
+    "meta.desc": "位於韓國忠州市聖西洞的一對一私人半永久工作室 LINE.GYEOL（線,結）。以14針機器線條眉技法，做出如原生眉毛般自然的效果，並可依臉型設計髮際線，同時提供眉部殘留色去除（舊眉殘留色整理與改眉）。100%預約制，2027年1月15日開幕。",
+    "meta.keywords": "忠州半永久, 忠州眉毛, 韓國半永久, 線條眉, 髮際線, 眉部殘留色去除, 眉部殘留色, 改眉, 舊眉修正, 忠州美容, LINE.GYEOL",
     "a11y.skip": "跳到內容",
     "a11y.lang": "選擇語言",
     "a11y.menu": "選單",
@@ -725,7 +758,7 @@
     "hero.fact1": "一對一私人",
     "hero.fact2": "100%預約制",
     "hero.fact3": "14針線條眉",
-    "hero.open": "2027年1月正式開幕",
+    "hero.open": "2027年1月15日正式開幕",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "線（Line）與紋理（Gyeol）",
@@ -744,6 +777,8 @@
     "sig3.d": "順著紋理修飾額頭與髮際線的邊界。不是畫上去的線，而是髮絲自然銜接的效果。",
     "sig4.t": "一對一私人預約制",
     "sig4.d": "在不與其他客人交錯的獨立空間裡，分析膚色、骨骼與臉型，經過充分溝通後確定設計。",
+    "sig5.t": "眉部殘留色去除",
+    "sig5.d": "整理以往紋繡留下的淡灰、泛紅等眉部殘留色，並順著原生眉流自然修飾。殘留情況與膚質不同，方法也不同，因此會在一對一諮詢後決定方案。",
 
     "proc.label": "PROCESS",
     "proc.title": "從預約到術後照顧",
@@ -796,6 +831,8 @@
     "menu3.d": "首次施作後整理紋理",
     "menu4.t": "一對一設計諮詢",
     "menu4.d": "分析膚色、骨骼與臉型後討論方向",
+    "menu5.t": "眉部殘留色去除",
+    "menu5.d": "整理舊眉殘留色 · 順著原生眉流設計",
 
     "book.label": "RESERVATION",
     "book.title": "預約",
@@ -835,12 +872,13 @@
     "svc.hairline": "髮際線",
     "svc.retouch": "補色",
     "svc.consult": "諮詢後決定",
+    "svc.residue": "眉部殘留色去除",
 
     "loc.label": "VISIT",
     "loc.title": "位置",
     "loc.addressT": "地址",
-    "loc.addrKo": "韓國 忠清北道 忠州市 聖西2街 20，2樓1號（聖西洞）",
-    "loc.addrEn": "2F-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
+    "loc.addrKo": "韓國 忠清北道 忠州市 聖西2街 20，2樓（聖西洞）",
+    "loc.addrEn": "2F, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, South Korea",
     "loc.hoursT": "營業時間",
     "loc.hours": "週一至週六 11:00–21:00（週日公休）",
     "loc.phoneT": "電話",
@@ -861,20 +899,23 @@
     "faq.q3": "在哪裡停車？",
     "faq.a3": "聖西洞公共停車場步行3分鐘，官衙谷商街停車場（CU前過人行道對面）步行1分鐘。",
     "faq.q4": "價格與開幕時間是？",
-    "faq.a4": "預定2027年1月開幕，價目表正在準備中。實際金額與所需時間將於諮詢時告知。",
+    "faq.a4": "預定2027年1月15日正式開幕，價目表正在準備中。實際金額與所需時間將於諮詢時告知。",
     "faq.q5": "可以用其他語言溝通嗎？",
     "faq.a5": "本網站提供韓語、英語、中文（簡體·繁體）、日語與越南語。預約文字產生器會同時產生韓語與英語，因此即使語言不同，也能準確傳達想要的療程與時間。",
+    "faq.q6": "眉部殘留色去除是什麼項目？",
+    "faq.a6": "這是整理以往施作留下的淡灰、泛紅等眉部殘留色，並順著原生眉流自然修飾的項目。殘留情況與膚質不同，處理方式也不同，會在一對一諮詢中一起確認眉部狀態後再決定方向。",
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一對一私人預約制",
     "footer.notice": "本頁施作照片包含練習作品。",
     "footer.biz": "商號 라인결（LINE.GYEOL）· 代表 백수경（Baek Su-kyeong）· 營業登記號 451-13-03393",
-    "footer.addr": "韓國 忠清北道 忠州市 聖西2街 20，2樓1號"
+    "footer.addr": "韓國 忠清北道 忠州市 聖西2街 20，2樓"
   },
 
   /* ------------------------------ Tiếng Việt ------------------------------ */
   vi: {
-    "meta.title": "LINE.GYEOL | Mày sợi tự nhiên & chân tóc — Studio phun xăm 1:1 tại Chungju, Hàn Quốc",
-    "meta.desc": "LINE.GYEOL là studio phun xăm thẩm mỹ riêng tư, mỗi lần một khách, tại Seongseo-dong, Chungju, Hàn Quốc. Kỹ thuật hairstroke 14 kim cho hàng mày tự nhiên như mày thật và chân tóc thiết kế theo khuôn mặt. Chỉ nhận khách theo hẹn — khai trương tháng 1/2027.",
+    "meta.title": "LINE.GYEOL | Mày sợi tự nhiên, chân tóc & xóa màu lông mày cũ — Studio phun xăm 1:1 tại Chungju, Hàn Quốc",
+    "meta.desc": "LINE.GYEOL là studio phun xăm thẩm mỹ riêng tư, mỗi lần một khách, tại Seongseo-dong, Chungju, Hàn Quốc. Kỹ thuật hairstroke 14 kim cho hàng mày tự nhiên như mày thật, chân tóc thiết kế theo khuôn mặt và xóa màu lông mày cũ. Chỉ nhận khách theo hẹn — khai trương ngày 15/1/2027.",
+    "meta.keywords": "phun xăm Chungju, mày sợi Chungju, xóa màu lông mày cũ, xóa màu mày cũ, xóa phun mày, phun mày Hàn Quốc, chân tóc, LINE.GYEOL",
     "a11y.skip": "Tới nội dung",
     "a11y.lang": "Chọn ngôn ngữ",
     "a11y.menu": "Menu",
@@ -898,7 +939,7 @@
     "hero.fact1": "Riêng tư 1:1",
     "hero.fact2": "Chỉ theo hẹn",
     "hero.fact3": "Hairstroke 14 kim",
-    "hero.open": "Khai trương tháng 1 năm 2027",
+    "hero.open": "Khai trương chính thức ngày 15/1/2027",
 
     "philo.label": "PHILOSOPHY",
     "philo.title": "Đường nét (Line) và thớ (Gyeol)",
@@ -917,6 +958,8 @@
     "sig3.d": "Làm mềm ranh giới giữa trán và chân tóc theo đúng thớ — không phải đường kẻ, mà như tóc tiếp nối một cách tự nhiên.",
     "sig4.t": "Hẹn riêng 1:1",
     "sig4.d": "Trong không gian riêng, không trùng lịch với khách khác, chúng tôi phân tích tông da, cấu trúc xương và khuôn mặt rồi chốt thiết kế sau khi tư vấn đầy đủ.",
+    "sig5.t": "Xóa màu lông mày cũ",
+    "sig5.d": "Làm đều lại màu mày cũ còn sót — vệt xám nhạt hay ửng đỏ từ lần làm trước — và chỉnh hàng mày theo đúng thớ lông tự nhiên. Phương pháp phụ thuộc tình trạng màu cũ và da, nên chúng tôi chốt hướng sau khi tư vấn 1:1.",
 
     "proc.label": "PROCESS",
     "proc.title": "Từ tin nhắn đầu tiên đến chăm sóc sau",
@@ -969,6 +1012,8 @@
     "menu3.d": "Chỉnh thớ sau lần đầu",
     "menu4.t": "Tư vấn thiết kế 1:1",
     "menu4.d": "Phân tích tông da, xương và khuôn mặt",
+    "menu5.t": "Xóa màu lông mày cũ",
+    "menu5.d": "Làm đều màu mày cũ còn sót · thiết kế theo thớ tự nhiên",
 
     "book.label": "RESERVATION",
     "book.title": "Đặt hẹn",
@@ -1008,12 +1053,13 @@
     "svc.hairline": "Chân tóc",
     "svc.retouch": "Dặm lại",
     "svc.consult": "Tư vấn rồi quyết định",
+    "svc.residue": "Xóa màu lông mày cũ",
 
     "loc.label": "VISIT",
     "loc.title": "Địa chỉ",
     "loc.addressT": "Địa chỉ",
-    "loc.addrKo": "Tầng 2-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Hàn Quốc",
-    "loc.addrEn": "충청북도 충주시 성서2길 20, 2층 1호 (성서동)",
+    "loc.addrKo": "Tầng 2, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Hàn Quốc",
+    "loc.addrEn": "충청북도 충주시 성서2길 20, 2층 (성서동)",
     "loc.hoursT": "Giờ mở cửa",
     "loc.hours": "Thứ 2 – Thứ 7, 11:00–21:00 (nghỉ Chủ nhật)",
     "loc.phoneT": "Điện thoại",
@@ -1034,14 +1080,16 @@
     "faq.q3": "Đỗ xe ở đâu?",
     "faq.a3": "Bãi đỗ công cộng Seongseo-dong cách 3 phút đi bộ; bãi đỗ khu thương mại Gwanagol (qua vạch sang đường trước CU) cách 1 phút đi bộ.",
     "faq.q4": "Giá và thời điểm khai trương?",
-    "faq.a4": "Dự kiến khai trương tháng 1/2027, bảng giá đang được chuẩn bị. Giá và thời gian cụ thể sẽ được thông báo khi tư vấn 1:1.",
+    "faq.a4": "Dự kiến khai trương chính thức ngày 15/1/2027, bảng giá đang được chuẩn bị. Giá và thời gian cụ thể sẽ được thông báo khi tư vấn 1:1.",
     "faq.q5": "Có thể trao đổi bằng ngôn ngữ khác không?",
     "faq.a5": "Trang web có tiếng Hàn, tiếng Anh, tiếng Trung (giản thể và phồn thể), tiếng Nhật và tiếng Việt. Công cụ tạo tin nhắn viết cả tiếng Hàn và tiếng Anh, nên dù khác ngôn ngữ, dịch vụ và thời gian bạn muốn vẫn được truyền đạt chính xác.",
+    "faq.q6": "Xóa màu lông mày cũ là gì?",
+    "faq.a6": "Đây là kỹ thuật làm đều lại màu mày cũ còn sót (xám nhạt, ửng đỏ...) từ lần làm mày trước, rồi chỉnh hàng mày theo đúng thớ lông tự nhiên. Tùy tình trạng màu cũ và da mà cách làm khác nhau, nên chúng tôi xem hàng mày cùng bạn trong buổi tư vấn 1:1 rồi mới quyết định hướng đi.",
 
     "footer.tagline": "Mày sợi tự nhiên, từng sợi một · Studio riêng tư chỉ nhận theo hẹn",
     "footer.notice": "Ảnh thực hiện trên trang có bao gồm bài luyện tập.",
     "footer.biz": "LINE.GYEOL (라인결) · Giám đốc Baek Su-kyeong · Số đăng ký kinh doanh 451-13-03393",
-    "footer.addr": "Tầng 2-1, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Hàn Quốc"
+    "footer.addr": "Tầng 2, 20 Seongseo 2-gil, Chungju-si, Chungcheongbuk-do, Hàn Quốc"
   }
 
   };

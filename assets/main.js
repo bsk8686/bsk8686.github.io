@@ -79,6 +79,8 @@
     document.title = t("meta.title");
     var md = $('meta[name="description"]');
     if (md) md.setAttribute("content", t("meta.desc"));
+    var mkw = $('meta[name="keywords"]');
+    if (mkw && t("meta.keywords")) mkw.setAttribute("content", t("meta.keywords"));
     var ogt = $('meta[property="og:title"]');
     if (ogt) ogt.setAttribute("content", t("meta.title"));
     var ogd = $('meta[property="og:description"]');
@@ -196,6 +198,7 @@
   var SVC = {
     brows:    { ko: "초자연눈썹 (14P 머신 헤어스트록)", en: "Natural hairstroke brows (14-pin machine)" },
     hairline: { ko: "얼굴형 맞춤 헤어라인",             en: "Custom hairline" },
+    residue:  { ko: "눈썹 잔흔제거",                     en: "Eyebrow pigment residue removal" },
     retouch:  { ko: "리터치",                            en: "Touch-up" },
     consult:  { ko: "상담 후 결정",                      en: "Consultation first, then decide" }
   };
