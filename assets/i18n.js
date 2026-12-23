@@ -8,9 +8,9 @@
 
   /* ------------------------------ 한국어 ------------------------------ */
   ko: {
-    "meta.title": "라인,결 LINE.GYEOL | 충주 초자연눈썹·남자 눈썹 전문·헤어라인·눈썹 잔흔제거 1인 프라이빗 반영구",
-    "meta.desc": "충북 충주시 성서동, 남자 눈썹 전문 1인 프라이빗 반영구 스튜디오 라인,결. 14P 머신 헤어스트록으로 한 올 한 올 결을 살리는 초자연눈썹과 얼굴형 맞춤 헤어라인, 눈썹 잔흔제거. 100% 예약제 · 2027년 1월 15일 오픈 예정.",
-    "meta.keywords": "남자 눈썹 전문, 충주 남자 눈썹, 충주 남자 눈썹문신, 남자 눈썹문신, 남자눈썹, 충주 반영구, 충주 눈썹문신, 충주 초자연눈썹, 충주 헤어라인, 충주 눈썹 잔흔제거, 충주 잔흔제거, 눈썹 잔흔제거, 잔흔제거, 성서동 반영구, 라인결, LINE.GYEOL, Chungju semi-permanent makeup, Chungju brows, men's brow specialist Chungju, men's brows Korea, hairstroke brows Korea, Chungju eyebrow pigment removal, eyebrow residue removal", 
+    "meta.title": "라인,결 LINE.GYEOL | 충주 남·여 초자연눈썹·헤어라인·눈썹 잔흔제거 1인 프라이빗 반영구",
+    "meta.desc": "충북 충주시 성서동, 남·여 초자연눈썹 1인 프라이빗 반영구 스튜디오 라인,결. 14P 머신 헤어스트록으로 한 올 한 올 결을 살리는 초자연눈썹과 얼굴형 맞춤 헤어라인, 눈썹 잔흔제거. 남자 눈썹도 자연스럽게 — 100% 예약제 · 2027년 1월 15일 오픈 예정.",
+    "meta.keywords": "남·여 초자연눈썹, 남자 눈썹 전문, 남자 눈썹, 남자 눈썹문신, 남자눈썹, 충주 남자 눈썹, 충주 남자 눈썹문신, 충주 반영구, 충주 눈썹문신, 충주 초자연눈썹, 충주 헤어라인, 충주 눈썹 잔흔제거, 충주 잔흔제거, 눈썹 잔흔제거, 잔흔제거, 성서동 반영구, 라인결, LINE.GYEOL, Chungju semi-permanent makeup, Chungju brows, men's brows Korea, men's brow specialist Chungju, hairstroke brows Korea, Chungju eyebrow pigment removal, eyebrow residue removal",
     "a11y.skip": "본문 바로가기",
     "a11y.lang": "언어 선택",
     "a11y.menu": "메뉴",
@@ -26,12 +26,13 @@
     "nav.book": "예약하기",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "한 올 한 올,",
+    "hero.title1": "남·여 모두의,",
     "hero.title2": "결을 살리는 초자연눈썹",
-    "hero.sub": "충주 성서동, 남자 눈썹 전문 1인 프라이빗 반영구 스튜디오 라인,결. 14P 머신 헤어스트록으로 원래 눈썹처럼 자연스럽게 — 100% 예약제로 한 분만을 위해 시간을 씁니다.",
+    "hero.sub": "충주 성서동, 남·여 초자연눈썹 1인 프라이빗 반영구 스튜디오 라인,결. 남자 눈썹도 자연스럽게 — 14P 머신 헤어스트록으로 원래 눈썹처럼 자연스럽게, 100% 예약제로 한 분만을 위해 시간을 씁니다.",
     "hero.cta": "예약 문의하기",
     "hero.cta2": "매장 둘러보기",
-    "hero.fact0": "남자 눈썹 전문",
+    "hero.fact0": "남·여 초자연눈썹",
+    "hero.fact0b": "남자 눈썹도 OK",
     "hero.fact1": "1인 프라이빗",
     "hero.fact2": "100% 예약제",
     "hero.fact3": "14P 헤어스트록",
@@ -208,6 +209,8 @@
     "faq.a6": "예전 시술로 남은 옅은 회색·붉은 기 같은 눈썹 잔흔을 정리하고, 본래 눈썹 결에 맞춰 자연스럽게 정돈하는 시술입니다. 잔흔의 상태와 피부에 따라 방법이 달라지므로, 1:1 상담에서 상태를 함께 확인한 뒤 방향을 정합니다.",
     "faq.q7": "리뷰 이벤트 혜택은 어떻게 되나요?",
     "faq.a7": "네이버·당근 리뷰를 남겨 주시면 미인점 1회 무료, 다음 시술·지인 초대 10,000원 할인, 당일 5,000원 반환 중 하나를 선택해 드립니다.",
+    "faq.q8": "남자 눈썹도 시술할 수 있나요?",
+    "faq.a8": "네, 남자 눈썹도 자연스럽게 해 드립니다. 남·여 모두 같은 메뉴와 가격으로 14P 머신 초자연눈썹을 받으실 수 있으며, 남자 눈썹은 얼굴형과 기존 눈썹의 결에 맞춰 과하지 않고 자연스럽게 디자인합니다. 남성 고객도 편하게 1:1 상담 후 예약해 주세요.",
 
     "footer.tagline": "한 올 한 올 결을 살리는 초자연눈썹 · 100% 1인 프라이빗 예약제",
     "footer.notice": "본 페이지의 시술 사진은 연습 모형 작업을 포함합니다.",
@@ -217,9 +220,9 @@
 
   /* ------------------------------ English ------------------------------ */
   en: {
-    "meta.title": "LINE.GYEOL | Men's Brow Specialist · Hairstroke Brows, Hairline & Eyebrow Residue Removal — Private 1:1 Studio in Chungju, Korea",
-    "meta.desc": "LINE.GYEOL is a men's brow specialist and one-guest private semi-permanent makeup studio in Seongseo-dong, Chungju, Korea. Hairstroke brows drawn hair by hair with a 14-pin machine, hairline shaped to your face, and eyebrow pigment residue removal. By appointment only — opening January 15, 2027.",
-    "meta.keywords": "men's brow specialist, men's brows Chungju, men's eyebrow specialist Korea, natural brows for men, Chungju semi-permanent makeup, Chungju brows, hairstroke brows Korea, eyebrow pigment removal, eyebrow residue removal, old eyebrow residue removal, eyebrow correction, Chungju beauty studio, LINE.GYEOL", 
+    "meta.title": "LINE.GYEOL | Hairstroke Brows for Women & Men (Men's Brows Welcome) · Hairline & Eyebrow Residue Removal — Private 1:1 Studio in Chungju, Korea",
+    "meta.desc": "LINE.GYEOL is a one-guest private semi-permanent makeup studio in Seongseo-dong, Chungju, Korea, with natural hairstroke brows for women and men. Men's brows are welcome too — brows drawn hair by hair with a 14-pin machine, hairline shaped to your face, and eyebrow pigment residue removal. By appointment only — opening January 15, 2027.",
+    "meta.keywords": "hairstroke brows for women and men, men's brow specialist, men's brows Chungju, men's eyebrow specialist Korea, natural brows for men, men's eyebrows, Chungju semi-permanent makeup, Chungju brows, hairstroke brows Korea, eyebrow pigment removal, eyebrow residue removal, old eyebrow residue removal, eyebrow correction, Chungju beauty studio, LINE.GYEOL",
     "a11y.skip": "Skip to content",
     "a11y.lang": "Select language",
     "a11y.menu": "Menu",
@@ -235,12 +238,13 @@
     "nav.book": "Book",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "One hair at a time,",
+    "hero.title1": "For women and men alike,",
     "hero.title2": "brows that keep their own grain",
-    "hero.sub": "A men's brow specialist and one-guest private semi-permanent studio in Seongseo-dong, Chungju. With the 14-pin hairstroke technique, brows are drawn to look like your own — one guest at a time, by appointment only.",
+    "hero.sub": "A one-guest private semi-permanent studio for women and men in Seongseo-dong, Chungju. Men's brows are welcome too — with the 14-pin hairstroke technique, brows are drawn to look like your own, one guest at a time, by appointment only.",
     "hero.cta": "Book a consultation",
     "hero.cta2": "See the studio",
-    "hero.fact0": "Men's Brow Specialist",
+    "hero.fact0": "Brows for Women & Men",
+    "hero.fact0b": "Men's Brows OK",
     "hero.fact1": "Private, one guest",
     "hero.fact2": "By appointment only",
     "hero.fact3": "14-pin hairstroke",
@@ -417,6 +421,8 @@
     "faq.a6": "It evens out the faint grey or reddish pigment residue left from a previous brow treatment and refines the brow along its natural hair grain. The right method depends on the residue and your skin, so we look at the brow together in a 1:1 consultation and then decide the direction.",
     "faq.q7": "How does the review event work?",
     "faq.a7": "Leave a review on Naver or Danggeun and choose one: a complimentary beauty mark session, ₩10,000 off your next treatment or a friend you invite, or ₩5,000 back on the day.",
+    "faq.q8": "Can men get their brows done too?",
+    "faq.a8": "Yes — men's brows are welcome, and we design them just as naturally. Women and men share the same menu and prices for 14-pin machine hairstroke brows. For men, the design follows your face shape and existing brow hair, kept soft and natural rather than heavy. Feel free to book a 1:1 consultation.",
 
     "footer.tagline": "Hairstroke brows, hair by hair · a private 1:1 studio, by appointment only",
     "footer.notice": "Treatment photographs on this page include practice work.",
@@ -426,9 +432,9 @@
 
   /* ------------------------------ 中文（简体） ------------------------------ */
   "zh-CN": {
-    "meta.title": "LINE.GYEOL 线,结｜忠州 男士眉部定制·自然线条眉·发际线·眉部残留色去除 一对一私人半永久工作室",
-    "meta.desc": "位于韩国忠州市圣西洞的一对一私人半永久工作室 LINE.GYEOL（线,结），专注男士眉部定制。以14针机器线条眉技法，做出如原生眉毛般自然的效果，并可按脸型设计发际线，同时提供眉部残留色去除（旧眉残留色整理与改眉）。100%预约制，2027年1月15日开业。",
-    "meta.keywords": "忠州 男士眉部定制, 忠州男士眉, 男士眉部定制, 男士眉毛, 男士修眉, 忠州半永久, 忠州眉毛, 韩国半永久, 线条眉, 发际线, 眉部残留色去除, 眉部残留色, 改眉, 旧眉修正, 忠州美容, LINE.GYEOL", 
+    "meta.title": "LINE.GYEOL 线,结｜忠州 男女自然线条眉（男士眉也欢迎）·发际线·眉部残留色去除 一对一私人半永久工作室",
+    "meta.desc": "位于韩国忠州市圣西洞的一对一私人半永久工作室 LINE.GYEOL（线,结），男女均可做自然线条眉（男士眉也欢迎）。以14针机器线条眉技法，做出如原生眉毛般自然的效果，并可按脸型设计发际线，同时提供眉部残留色去除（旧眉残留色整理与改眉）。100%预约制，2027年1月15日开业。",
+    "meta.keywords": "男女自然线条眉, 男士眉部定制, 忠州 男士眉部定制, 忠州男士眉, 男士眉毛, 男士修眉, 忠州半永久, 忠州眉毛, 韩国半永久, 线条眉, 发际线, 眉部残留色去除, 眉部残留色, 改眉, 旧眉修正, 忠州美容, LINE.GYEOL",
     "a11y.skip": "跳到正文",
     "a11y.lang": "选择语言",
     "a11y.menu": "菜单",
@@ -444,12 +450,13 @@
     "nav.book": "预约",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "一根一根，",
+    "hero.title1": "男女皆宜，",
     "hero.title2": "顺着原生眉流生长",
-    "hero.sub": "忠州圣西洞的一对一私人半永久工作室 LINE.GYEOL，专注男士眉部定制。14针机器线条眉，做出如同自己眉毛般自然的效果——100%预约制，一次只服务一位客人。",
+    "hero.sub": "忠州圣西洞的一对一私人半永久工作室 LINE.GYEOL，男女均可做自然线条眉（男士眉也欢迎）。14针机器线条眉，做出如同自己眉毛般自然的效果——100%预约制，一次只服务一位客人。",
     "hero.cta": "预约咨询",
     "hero.cta2": "看看店里",
-    "hero.fact0": "男士眉部定制",
+    "hero.fact0": "男女自然线条眉",
+    "hero.fact0b": "男士眉也欢迎",
     "hero.fact1": "一对一私人",
     "hero.fact2": "100%预约制",
     "hero.fact3": "14针线条眉",
@@ -626,6 +633,8 @@
     "faq.a6": "这是整理以往施术留下的淡灰、泛红等眉部残留色，并顺着原生眉流自然修饰的项目。残留情况与肤质不同，处理方式也不同，会在一对一沟通中一起确认眉部状态后再决定方向。",
     "faq.q7": "评价活动有什么优惠？",
     "faq.a7": "在 Naver 或 Danggeun 留下评价，可从美人痣1次免费、下次项目或邀请朋友 ₩10,000 优惠、当日返还 ₩5,000 中选择一项。",
+    "faq.q8": "男士也可以做眉吗？",
+    "faq.a8": "当然可以，男士眉也欢迎，我们会做得同样自然。男女项目与价格相同，均可做14针机器自然线条眉；男士眉会根据脸型与原生眉毛来设计，保持干净柔和、不夸张。欢迎一对一咨询后预约。",
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一对一私人预约制",
     "footer.notice": "本页施术照片包含练习作品。",
@@ -635,9 +644,9 @@
 
   /* ------------------------------ 日本語 ------------------------------ */
   ja: {
-    "meta.title": "LINE.GYEOL ライン,ギョル｜忠州 メンズ眉専門・自然なヘアストローク眉・ヘアライン・眉毛の残り色素除去 完全予約制プライベートサロン",
-    "meta.desc": "韓国・忠州（チュンジュ）聖西洞の完全予約制プライベート半永久サロン「ライン,ギョル」。メンズ眉専門。14本針のマシンヘアストロークで、自眉のように自然な眉と顔の形に合わせたヘアライン、眉毛の残り色素除去を。2027年1月15日オープン予定。",
-    "meta.keywords": "忠州 メンズ眉専門, 忠州 メンズ眉, メンズ眉専門, メンズ眉毛, 男性 眉, 忠州 半永久, 忠州 眉, 韓国 ヘアストローク, 眉毛 残り色素除去, 眉 残り色素, 色素除去, ヘアライン, プライベートサロン, LINE.GYEOL", 
+    "meta.title": "LINE.GYEOL ライン,ギョル｜忠州 男女対応の自然なヘアストローク眉（メンズ眉もOK）・ヘアライン・眉毛の残り色素除去 完全予約制プライベートサロン",
+    "meta.desc": "韓国・忠州（チュンジュ）聖西洞の完全予約制プライベート半永久サロン「ライン,ギョル」。女性も男性も自然なヘアストローク眉を（メンズ眉もOK）。14本針のマシンヘアストロークで、自眉のように自然な眉と顔の形に合わせたヘアライン、眉毛の残り色素除去を。2027年1月15日オープン予定。",
+    "meta.keywords": "男女対応 ヘアストローク眉, 忠州 メンズ眉専門, 忠州 メンズ眉, メンズ眉専門, メンズ眉毛, 男性 眉, 忠州 半永久, 忠州 眉, 韓国 ヘアストローク, 眉毛 残り色素除去, 眉 残り色素, 色素除去, ヘアライン, プライベートサロン, LINE.GYEOL",
     "a11y.skip": "本文へスキップ",
     "a11y.lang": "言語を選択",
     "a11y.menu": "メニュー",
@@ -653,12 +662,13 @@
     "nav.book": "ご予約",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "一本一本、",
+    "hero.title1": "女性も男性も、",
     "hero.title2": "生え際の流れを活かす眉",
-    "hero.sub": "忠州・聖西洞の完全予約制プライベート半永久サロン、ライン,ギョル。メンズ眉専門。14本針のマシンヘアストロークで自眉のように自然に。100%予約制で、お一人だけの時間を大切にしています。",
+    "hero.sub": "忠州・聖西洞の完全予約制プライベート半永久サロン、ライン,ギョル。男女どちらも自然なヘアストローク眉を（メンズ眉もOK）。14本針のマシンヘアストロークで自眉のように自然に。100%予約制で、お一人だけの時間を大切にしています。",
     "hero.cta": "ご予約・ご相談",
     "hero.cta2": "サロンを見る",
-    "hero.fact0": "メンズ眉専門",
+    "hero.fact0": "男女のヘアストローク眉",
+    "hero.fact0b": "メンズ眉もOK",
     "hero.fact1": "完全個室",
     "hero.fact2": "100%予約制",
     "hero.fact3": "14本針ヘアストローク",
@@ -835,6 +845,8 @@
     "faq.a6": "以前の施術で残った薄いグレーや赤みなどの眉の残り色素を整え、本来の眉の流れに沿って自然に整える施術です。残り色素の状態や肌によって方法が変わるので、1対1のカウンセリングで眉の状態を確認してから方向を決めます。",
     "faq.q7": "レビューイベントの特典は？",
     "faq.a7": "Naver・Danggeun にレビューを書くと、ほくろ1回無料・次回施術やご友人紹介で ₩10,000 割引・当日 ₩5,000 キャッシュバックの中から1つお選びいただけます。",
+    "faq.q8": "男性も施術できますか？",
+    "faq.a8": "はい、メンズ眉も歓迎です。女性も男性も同じメニュー・同じ料金で、14本針マシンの自然なヘアストローク眉を受けていただけます。メンズ眉は顔の形と元の眉の流れに合わせ、やりすぎない自然な仕上がりにデザインします。お気軽に1対1のカウンセリングからご予約ください。",
 
     "footer.tagline": "一本一本、生え際の流れを活かす眉 · 完全予約制のプライベートサロン",
     "footer.notice": "本ページの写真には練習作品が含まれます。",
@@ -844,9 +856,9 @@
 
   /* ------------------------------ 中文（繁體） ------------------------------ */
   "zh-TW": {
-    "meta.title": "LINE.GYEOL 線,結｜忠州 男士眉部訂製·自然線條眉·髮際線·眉部殘留色去除 一對一私人半永久工作室",
-    "meta.desc": "位於韓國忠州市聖西洞的一對一私人半永久工作室 LINE.GYEOL（線,結），專注男士眉部訂製。以14針機器線條眉技法，做出如原生眉毛般自然的效果，並可依臉型設計髮際線，同時提供眉部殘留色去除（舊眉殘留色整理與改眉）。100%預約制，2027年1月15日開幕。",
-    "meta.keywords": "忠州 男士眉部訂製, 忠州男士眉, 男士眉部訂製, 男士眉毛, 男士修眉, 忠州半永久, 忠州眉毛, 韓國半永久, 線條眉, 髮際線, 眉部殘留色去除, 眉部殘留色, 改眉, 舊眉修正, 忠州美容, LINE.GYEOL", 
+    "meta.title": "LINE.GYEOL 線,結｜忠州 男女自然線條眉（男士眉也歡迎）·髮際線·眉部殘留色去除 一對一私人半永久工作室",
+    "meta.desc": "位於韓國忠州市聖西洞的一對一私人半永久工作室 LINE.GYEOL（線,結），男女皆可做自然線條眉（男士眉也歡迎）。以14針機器線條眉技法，做出如原生眉毛般自然的效果，並可依臉型設計髮際線，同時提供眉部殘留色去除（舊眉殘留色整理與改眉）。100%預約制，2027年1月15日開幕。",
+    "meta.keywords": "男女自然線條眉, 男士眉部訂製, 忠州 男士眉部訂製, 忠州男士眉, 男士眉毛, 男士修眉, 忠州半永久, 忠州眉毛, 韓國半永久, 線條眉, 髮際線, 眉部殘留色去除, 眉部殘留色, 改眉, 舊眉修正, 忠州美容, LINE.GYEOL",
     "a11y.skip": "跳到內容",
     "a11y.lang": "選擇語言",
     "a11y.menu": "選單",
@@ -862,12 +874,13 @@
     "nav.book": "預約",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "一根一根，",
+    "hero.title1": "男女皆宜，",
     "hero.title2": "順著原生眉流生長",
-    "hero.sub": "忠州聖西洞的一對一私人半永久工作室 LINE.GYEOL，專注男士眉部訂製。14針機器線條眉，做出如同自己眉毛般自然的效果——100%預約制，一次只服務一位客人。",
+    "hero.sub": "忠州聖西洞的一對一私人半永久工作室 LINE.GYEOL，男女皆可做自然線條眉（男士眉也歡迎）。14針機器線條眉，做出如同自己眉毛般自然的效果——100%預約制，一次只服務一位客人。",
     "hero.cta": "預約諮詢",
     "hero.cta2": "看看店裡",
-    "hero.fact0": "男士眉部訂製",
+    "hero.fact0": "男女自然線條眉",
+    "hero.fact0b": "男士眉也歡迎",
     "hero.fact1": "一對一私人",
     "hero.fact2": "100%預約制",
     "hero.fact3": "14針線條眉",
@@ -1044,6 +1057,8 @@
     "faq.a6": "這是整理以往施作留下的淡灰、泛紅等眉部殘留色，並順著原生眉流自然修飾的項目。殘留情況與膚質不同，處理方式也不同，會在一對一諮詢中一起確認眉部狀態後再決定方向。",
     "faq.q7": "評價活動有什麼優惠？",
     "faq.a7": "在 Naver 或 Danggeun 留下評價，可從美人痣1次免費、下次療程或邀請朋友 ₩10,000 優惠、當日返還 ₩5,000 中選擇一項。",
+    "faq.q8": "男士也可以做眉嗎？",
+    "faq.a8": "當然可以，男士眉也歡迎，我們會做得同樣自然。男女項目與價格相同，皆可做14針機器自然線條眉；男士眉會依臉型與原生眉毛設計，乾淨柔和、不誇張。歡迎一對一諮詢後預約。",
 
     "footer.tagline": "一根一根保留原生眉流 · 100%一對一私人預約制",
     "footer.notice": "本頁施作照片包含練習作品。",
@@ -1053,9 +1068,9 @@
 
   /* ------------------------------ Tiếng Việt ------------------------------ */
   vi: {
-    "meta.title": "LINE.GYEOL | Chuyên mày nam · Mày sợi tự nhiên, chân tóc & xóa màu lông mày cũ — Studio phun xăm 1:1 tại Chungju, Hàn Quốc",
-    "meta.desc": "LINE.GYEOL là studio phun xăm thẩm mỹ riêng tư, mỗi lần một khách, chuyên mày nam tại Seongseo-dong, Chungju, Hàn Quốc. Kỹ thuật hairstroke 14 kim cho hàng mày tự nhiên như mày thật, chân tóc thiết kế theo khuôn mặt và xóa màu lông mày cũ. Chỉ nhận khách theo hẹn — khai trương ngày 15/1/2027.",
-    "meta.keywords": "chuyên mày nam, mày nam Chungju, phun xăm mày nam, phun xăm Chungju, mày sợi Chungju, xóa màu lông mày cũ, xóa màu mày cũ, xóa phun mày, phun mày Hàn Quốc, chân tóc, LINE.GYEOL", 
+    "meta.title": "LINE.GYEOL | Mày sợi tự nhiên cho nam & nữ (mày nam cũng chào đón) · Chân tóc & xóa màu lông mày cũ — Studio phun xăm 1:1 tại Chungju, Hàn Quốc",
+    "meta.desc": "LINE.GYEOL là studio phun xăm thẩm mỹ riêng tư, mỗi lần một khách, tại Seongseo-dong, Chungju, Hàn Quốc, nhận cả nam và nữ (mày nam cũng chào đón). Kỹ thuật hairstroke 14 kim cho hàng mày tự nhiên như mày thật, chân tóc thiết kế theo khuôn mặt và xóa màu lông mày cũ. Chỉ nhận khách theo hẹn — khai trương ngày 15/1/2027.",
+    "meta.keywords": "mày sợi tự nhiên cho nam và nữ, chuyên mày nam, mày nam Chungju, phun xăm mày nam, phun xăm Chungju, mày sợi Chungju, xóa màu lông mày cũ, xóa màu mày cũ, xóa phun mày, phun mày Hàn Quốc, chân tóc, LINE.GYEOL",
     "a11y.skip": "Tới nội dung",
     "a11y.lang": "Chọn ngôn ngữ",
     "a11y.menu": "Menu",
@@ -1071,12 +1086,13 @@
     "nav.book": "Đặt hẹn",
 
     "hero.eyebrow": "CHUNGJU · 1:1 PRIVATE SEMI-PERMANENT STUDIO",
-    "hero.title1": "Từng sợi một,",
+    "hero.title1": "Cho cả nam và nữ,",
     "hero.title2": "hàng mày giữ đúng thớ tự nhiên",
-    "hero.sub": "Studio phun xăm riêng tư tại Seongseo-dong, Chungju, chuyên mày nam. Kỹ thuật hairstroke bằng máy 14 kim cho hàng mày tự nhiên như mày vốn có — chỉ nhận theo hẹn, mỗi lần một khách.",
+    "hero.sub": "Studio phun xăm riêng tư tại Seongseo-dong, Chungju, nhận cả nam và nữ (mày nam cũng chào đón). Kỹ thuật hairstroke bằng máy 14 kim cho hàng mày tự nhiên như mày vốn có — chỉ nhận theo hẹn, mỗi lần một khách.",
     "hero.cta": "Đặt hẹn tư vấn",
     "hero.cta2": "Xem không gian",
-    "hero.fact0": "Chuyên mày nam",
+    "hero.fact0": "Mày cho nam & nữ",
+    "hero.fact0b": "Mày nam cũng OK",
     "hero.fact1": "Riêng tư 1:1",
     "hero.fact2": "Chỉ theo hẹn",
     "hero.fact3": "Hairstroke 14 kim",
@@ -1253,6 +1269,8 @@
     "faq.a6": "Đây là kỹ thuật làm đều lại màu mày cũ còn sót (xám nhạt, ửng đỏ...) từ lần làm mày trước, rồi chỉnh hàng mày theo đúng thớ lông tự nhiên. Tùy tình trạng màu cũ và da mà cách làm khác nhau, nên chúng tôi xem hàng mày cùng bạn trong buổi tư vấn 1:1 rồi mới quyết định hướng đi.",
     "faq.q7": "Sự kiện đánh giá có ưu đãi gì?",
     "faq.a7": "Đánh giá trên Naver hoặc Danggeun, bạn chọn một trong: miễn phí 1 lần nốt ruồi thẩm mỹ, giảm ₩10,000 cho lần làm tiếp theo hoặc khi giới thiệu bạn bè, hoặc hoàn ₩5,000 ngay trong ngày.",
+    "faq.q8": "Nam giới có làm mày được không?",
+    "faq.a8": "Được ạ — mày nam cũng được chào đón và làm tự nhiên như của nữ. Nam và nữ cùng bảng giá, cùng dịch vụ mày sợi tự nhiên bằng máy 14 kim. Với nam giới, thiết kế dựa theo khuôn mặt và hàng mày sẵn có, giữ gọn và tự nhiên chứ không quá đậm. Bạn cứ đặt hẹn tư vấn 1:1 nhé.",
 
     "footer.tagline": "Mày sợi tự nhiên, từng sợi một · Studio riêng tư chỉ nhận theo hẹn",
     "footer.notice": "Ảnh thực hiện trên trang có bao gồm bài luyện tập.",
