@@ -311,7 +311,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .price-extra{display:grid;grid-template-columns:1fr 1fr;gap:clamp(16px,2.2vw,28px);margin-top:34px}
 .pe-col{background:var(--white);border:1px solid var(--line);border-radius:3px;padding:clamp(22px,2.8vw,32px)}
 .pe-col .label{margin-bottom:8px;font-size:.68rem}
-.pe-title{font-size:1.06rem;margin:0 0 14px;font-weight:400}
+.pe-title{font-size:1.06rem;margin:0 0 14px;font-weight:400;text-wrap:balance;word-break:keep-all}
 .pe-title em{font-style:normal;color:var(--gold-deep);font-size:.84em;font-family:var(--sans);letter-spacing:.04em}
 .guide-list{margin:0}
 .g-row{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:13px 0;border-bottom:1px dashed var(--line)}
