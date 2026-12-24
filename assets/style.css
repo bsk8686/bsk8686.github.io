@@ -287,6 +287,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .open-strip .os-sep{width:1px;height:14px;background:rgba(214,187,141,.5)}
 .open-strip .os-main{font-family:var(--serif);font-size:1rem;letter-spacing:.08em}
 .open-strip .os-same{font-size:.78rem;letter-spacing:.08em;color:rgba(251,247,241,.75)}
+.open-strip .os-sub{flex:0 0 100%;text-align:center;font-family:var(--serif);font-size:.82rem;letter-spacing:.05em;color:var(--gold-soft)}
 .price-anchor{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin:10px 0 0;padding:10px 16px;background:var(--white);border:1px solid rgba(185,147,90,.45);border-left:3px solid var(--gold);border-radius:2px;text-align:center}
 .price-anchor .pa-tag{font-family:var(--latin);font-size:.72rem;letter-spacing:.2em;color:var(--gold-deep);white-space:nowrap}
 .price-anchor .pa-txt{font-size:.86rem;color:var(--ink);letter-spacing:.01em;line-height:1.6}
@@ -299,6 +300,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .p-row:last-child{border-bottom:0}
 .p-info{min-width:0}
 .p-name{font-size:1.16rem;color:var(--charcoal);margin:0;font-weight:400}
+.p-off{display:inline-block;margin-left:8px;padding:1px 8px;border:1px solid var(--gold-soft);border-radius:999px;font-family:var(--sans);font-style:normal;font-size:.68rem;font-weight:500;letter-spacing:.02em;color:var(--gold-deep);vertical-align:middle;line-height:1.6}
 .p-desc{font-size:.8rem;color:var(--muted);margin:4px 0 0;letter-spacing:.02em;line-height:1.6}
 .p-price{display:flex;align-items:baseline;gap:10px;white-space:nowrap;text-align:right;flex:0 0 auto}
 .p-was{font-size:.82rem;color:var(--muted-2);letter-spacing:.01em}
@@ -526,6 +528,7 @@ ul,ol{margin:0;padding:0;list-style:none}
   .open-strip .os-yr{font-size:.72rem}
   .open-strip .os-main{font-size:.92rem}
   .open-strip .os-same{font-size:.72rem}
+  .open-strip .os-sub{font-size:.72rem}
   .p-row{flex-direction:column;align-items:flex-start;gap:8px;padding:18px 4px}
   .p-name{font-size:1.05rem}
   .p-price{flex-wrap:wrap;white-space:normal;text-align:left;gap:4px 10px}
