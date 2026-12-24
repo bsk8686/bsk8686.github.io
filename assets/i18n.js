@@ -90,7 +90,7 @@
     "gal.cap3": "시술 베드",
     "gal.cap4": "눈썹 결 연습 · 헤어스트록",
     "gal.cap5": "눈썹 결 연습 · 한 올씩",
-    "gal.cap6": "눈썹 결 연습 · 방향과 밀도",
+    "gal.cap6": "5D 실리콘 연습 · 눈썹 결",
     "gal.note": "연습 모형에 그린 작업 사진이며, 실제 고객 시술 사진은 오픈 후 차례로 업데이트됩니다.",
 
     "price.label": "MENU",
@@ -315,7 +315,7 @@
     "gal.cap3": "Treatment bed",
     "gal.cap4": "Practice · hairstroke",
     "gal.cap5": "Practice · hair by hair",
-    "gal.cap6": "Practice · direction and density",
+    "gal.cap6": "5D silicone practice · brow strokes",
     "gal.note": "These are strokes drawn on practice skin. Photographs of client work will be added after opening.",
 
     "price.label": "MENU",
@@ -540,7 +540,7 @@
     "gal.cap3": "施术床",
     "gal.cap4": "眉部练习 · 线条眉",
     "gal.cap5": "眉部练习 · 一根一根",
-    "gal.cap6": "眉部练习 · 方向与密度",
+    "gal.cap6": "5D 硅胶练习 · 眉部线条",
     "gal.note": "以上为练习皮上的作品，实际客人的施术照片将在开业后陆续更新。",
 
     "price.label": "MENU",
@@ -765,7 +765,7 @@
     "gal.cap3": "施術ベッド",
     "gal.cap4": "眉の練習・ヘアストローク",
     "gal.cap5": "眉の練習・一本ずつ",
-    "gal.cap6": "眉の練習・方向と密度",
+    "gal.cap6": "5Dシリコン練習・眉の毛流れ",
     "gal.note": "練習用のモデルに描いた作品です。実際のお客様の施術写真はオープン後に順次掲載します。",
 
     "price.label": "MENU",
@@ -990,7 +990,7 @@
     "gal.cap3": "施作床",
     "gal.cap4": "眉部練習 · 線條眉",
     "gal.cap5": "眉部練習 · 一根一根",
-    "gal.cap6": "眉部練習 · 方向與密度",
+    "gal.cap6": "5D 矽膠練習 · 眉部線條",
     "gal.note": "以上為練習皮上的作品，實際客人的施作照片將在開幕後陸續更新。",
 
     "price.label": "MENU",
@@ -1215,7 +1215,7 @@
     "gal.cap3": "Giường thực hiện",
     "gal.cap4": "Luyện mày · hairstroke",
     "gal.cap5": "Luyện mày · từng sợi",
-    "gal.cap6": "Luyện mày · hướng và độ dày",
+    "gal.cap6": "Luyện silicone 5D · nét mày",
     "gal.note": "Đây là các bài vẽ trên da mô phỏng; ảnh khách thật sẽ được cập nhật sau khi khai trương.",
 
     "price.label": "MENU",

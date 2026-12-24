@@ -18,7 +18,8 @@ website/
    ├─ exterior.jpg            매장 외관
    ├─ interior.jpg            내부 인테리어
    ├─ bed.jpg                 시술 베드
-   ├─ brows-1~3.jpg           눈썹 결 연습 작업
+   ├─ brows-1~2.jpg           눈썹 결 연습 작업 (실리콘 패드)
+   ├─ practice-5d-silicone.jpg 5D 실리콘 눈썹 연습 패드
    ├─ logo.jpg                로고
    ├─ director.jpg            대표 원장 백수경 프로필 사진
    ├─ director-placeholder.svg 원장님 사진 자리 (예비용, 현재 쓰지 않음)
