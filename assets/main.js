@@ -195,22 +195,24 @@
   }
 
   /* ============================================================
-     예약 문구 만들기
+     간단 예약 문의 — 문의 문구 자동 생성 & 복사 / 카톡·인스타 열기
      ============================================================ */
   var SVC = {
-    brows:    { ko: "초자연눈썹 (14P 머신 헤어스트록)", en: "Natural hairstroke brows (14-pin machine)" },
-    eyeliner: { ko: "아이라인",                           en: "Eyeliner" },
-    hairline: { ko: "얼굴형 맞춤 헤어라인",             en: "Custom hairline" },
-    residue:  { ko: "눈썹 잔흔제거 (1회)",                en: "Eyebrow pigment residue removal (1 session)" },
-    residue3: { ko: "눈썹 잔흔제거 3회 패키지",            en: "Eyebrow pigment residue removal — 3-session package" },
-    residue5: { ko: "눈썹 잔흔제거 5회 패키지",            en: "Eyebrow pigment residue removal — 5-session package" },
-    retouch:  { ko: "리터치",                            en: "Touch-up" },
-    consult:  { ko: "상담 후 결정",                      en: "Consultation first, then decide" }
+    brows:    { ko: "초자연눈썹 (14P 머신 헤어스트록 · 남·여·시니어)", en: "Natural hairstroke brows (14-pin machine · women, men & seniors)" },
+    eyeliner: { ko: "아이라인",                               en: "Eyeliner" },
+    hairline: { ko: "얼굴형 맞춤 헤어라인",                   en: "Custom hairline" },
+    residue:  { ko: "눈썹·아이라인 잔흔제거 (1회)",            en: "Eyebrow & eyeliner pigment residue removal (1 session)" },
+    residue3: { ko: "눈썹·아이라인 잔흔제거 3회 패키지",        en: "Eyebrow & eyeliner pigment residue removal — 3-session package" },
+    residue5: { ko: "눈썹·아이라인 잔흔제거 5회 패키지",        en: "Eyebrow & eyeliner pigment residue removal — 5-session package" },
+    retouch:  { ko: "리터치",                                  en: "Touch-up" },
+    consult:  { ko: "상담 후 결정",                            en: "Consultation first, then decide" }
   };
 
   var elName = $("#bkName"), elPhone = $("#bkPhone"), elSvc = $("#bkService"),
-      elDate = $("#bkDate"), elTime = $("#bkTime"), elNote = $("#bkNote"),
-      elMsg = $("#bkMessage"), copyBtn = $("#copyBtn"), status = $("#copyStatus");
+      elDate = $("#bkDate"), elTime = $("#bkTime"),
+      kakaoGo = $("#kakaoGo"), instaGo = $("#instaGo"),
+      copyBtn = $("#copyBtn"), status = $("#copyStatus");
+  var currentMsg = "";
 
   /* 시간 옵션 11:00 ~ 20:00 (영업시간 11:00~21:00) */
   if (elTime && elTime.options.length <= 1) {
@@ -243,21 +245,13 @@
       return date + " (" + wd + ")";
     } catch (e) { return iso; }
   }
+
   function buildMessage() {
-    if (!elMsg) return;
     var name = (elName && elName.value || "").trim();
     var phone = (elPhone && elPhone.value || "").trim();
-    var note = (elNote && elNote.value || "").trim();
     var dateIso = elDate && elDate.value;
     var timeVal = elTime && elTime.value;
-    var svcKey = elSvc && elSvc.value || "brows";
-
-    if (!name && !dateIso && !timeVal) {
-      elMsg.value = t("helper.emptyMsg");
-      if (copyBtn) copyBtn.disabled = true;
-      return;
-    }
-    if (copyBtn) copyBtn.disabled = false;
+    var svcKey = (elSvc && elSvc.value) || "brows";
 
     var koDate = fmtDateKo(dateIso) || "";
     var enDate = fmtDateEn(dateIso) || "";
@@ -270,7 +264,6 @@
     if (koDate) ko.push("· 희망 날짜: " + koDate);
     ko.push("· 희망 시간: " + koTime);
     if (phone) ko.push("· 연락처: " + phone);
-    if (note) ko.push("· 남기실 말: " + note);
     ko.push("");
     ko.push("가능한 시간이 있으면 알려주세요. 감사합니다.");
 
@@ -280,56 +273,75 @@
     if (enDate) en.push("· Preferred date: " + enDate);
     en.push("· Preferred time: " + enTime);
     if (phone) en.push("· Contact: " + phone);
-    if (note) en.push("· Note: " + note);
     en.push("");
     en.push("Please let me know what times are available. Thank you.");
 
-    elMsg.value = ko.join("\n") + "\n\n" + en.join("\n");
+    currentMsg = ko.join("\n") + "\n\n" + en.join("\n");
   }
 
-  ["input", "change"].forEach(function (ev) {
-    [elName, elPhone, elSvc, elDate, elTime, elNote].forEach(function (el) {
-      if (el) el.addEventListener(ev, buildMessage);
-    });
+  [elName, elPhone, elSvc, elDate, elTime].forEach(function (el) {
+    if (!el) return;
+    el.addEventListener("input", buildMessage);
+    el.addEventListener("change", buildMessage);
   });
 
   function setStatus(msg) {
     if (!status) return;
     status.textContent = msg;
     window.clearTimeout(setStatus._t);
-    setStatus._t = window.setTimeout(function () { status.textContent = ""; }, 4200);
+    setStatus._t = window.setTimeout(function () { status.textContent = ""; }, 5200);
+  }
+
+  /* 동기 복사 — 클립보드 API가 막힌 환경이나 새 탭을 여는 클릭에서도 안전 */
+  function copyTextSync(text) {
+    try {
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.top = "-9999px";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.select();
+      var ok = document.execCommand("copy");
+      document.body.removeChild(ta);
+      return ok;
+    } catch (err) { return false; }
   }
 
   function copyText(text) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text);
+      return navigator.clipboard.writeText(text).catch(function () {
+        if (copyTextSync(text)) return;
+        throw new Error("copy failed");
+      });
     }
     return new Promise(function (resolve, reject) {
-      try {
-        var ta = document.createElement("textarea");
-        ta.value = text;
-        ta.setAttribute("readonly", "");
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        var ok = document.execCommand("copy");
-        document.body.removeChild(ta);
-        ok ? resolve() : reject(new Error("copy failed"));
-      } catch (err) { reject(err); }
+      copyTextSync(text) ? resolve() : reject(new Error("copy failed"));
     });
   }
 
-  if (copyBtn && elMsg) {
+  if (copyBtn) {
     copyBtn.addEventListener("click", function () {
-      if (copyBtn.disabled) return;
-      copyText(elMsg.value).then(function () {
+      copyText(currentMsg).then(function () {
         setStatus(t("helper.copied"));
       }).catch(function () {
-        elMsg.focus();
-        elMsg.select();
         setStatus(t("helper.copyFail"));
       });
+    });
+  }
+
+  if (kakaoGo) {
+    kakaoGo.addEventListener("click", function () {
+      if (copyTextSync(currentMsg)) setStatus(t("helper.copiedKakao"));
+      else setStatus(t("helper.openKakao"));
+    });
+  }
+  if (instaGo) {
+    instaGo.addEventListener("click", function () {
+      if (copyTextSync(currentMsg)) setStatus(t("helper.copiedInsta"));
+      else setStatus(t("helper.openInsta"));
     });
   }
 
